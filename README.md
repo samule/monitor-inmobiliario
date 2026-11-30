@@ -19,7 +19,10 @@ The computer that created the project does not need to be on.
 
 Use **Actions > Update and publish report > Run workflow** to start an extra update.
 The job uses GitHub's temporary built-in token. It does not use a personal token.
-If a source fails or data validation fails, the job fails and keeps the last published site.
+Each download is retried twice (after 5 and 20 seconds) on network errors, timeouts and server errors.
+If a source still fails or data validation fails, the job fails and keeps the last published site.
+FRED does not answer requests with the project's own user agent, so that source uses Python's default one
+(`python_user_agent` in `config/sources.json`).
 The Actions run contains the error and a diagnostics artifact.
 
 Source series remain monthly or quarterly. A weekly check does not create weekly observations.

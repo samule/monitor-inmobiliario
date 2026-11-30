@@ -194,4 +194,25 @@ class PipelineTests(unittest.TestCase):
         self.assertEqual((h['rows']['salario'][j],h['rows']['precio'][j]),('rojo','rojo'))
         for row in h['rows'].values(): self.assertEqual(len(row),len(h['periods']))
 
+    def test_downloads_retry_only_transient_failures(self):
+        from urllib.error import HTTPError, URLError
+        waits=[]; original=m.time.sleep; m.time.sleep=waits.append
+        try:
+            calls=[]
+            def flaky():
+                calls.append(1)
+                if len(calls)<3: raise URLError('timed out')
+                return b'ok'
+            self.assertEqual(m.retrying(flaky),b'ok'); self.assertEqual(waits,list(m.RETRY_WAITS))
+            calls.clear(); waits.clear()
+            def down(): calls.append(1); raise TimeoutError('timed out')
+            with self.assertRaises(TimeoutError): m.retrying(down)
+            self.assertEqual(len(calls),3)
+            calls.clear()
+            def missing(): calls.append(1); raise HTTPError('u',404,'Not Found',None,None)
+            with self.assertRaises(HTTPError): m.retrying(missing)
+            self.assertEqual(len(calls),1)
+            self.assertTrue(m.transient(HTTPError('u',503,'Unavailable',None,None)))
+        finally: m.time.sleep=original
+
 if __name__=='__main__': unittest.main()

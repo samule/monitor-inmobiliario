@@ -8,6 +8,7 @@ import json
 import math
 import re
 import sys
+import time
 import warnings
 from collections import defaultdict
 from contextlib import contextmanager
@@ -16,6 +17,7 @@ from datetime import datetime, date
 from html.parser import HTMLParser
 from pathlib import Path
 from statistics import mean, median
+from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 from urllib.parse import urljoin, urlparse, urlencode
 from zoneinfo import ZoneInfo
@@ -260,19 +262,43 @@ class Links(HTMLParser):
             url=dict(attrs).get('href','')
             if url: self.links.append(url)
 
-def fetch(url):
-    request=Request(url,headers={'User-Agent':'MonitorInmobiliarioLocal/1.0','Accept':'*/*'})
-    with urlopen(request,timeout=40) as r:
-        content=r.read(20_000_001)
-        if len(content)>20_000_000: raise ValueError('Descarga demasiado grande')
-        return content
+RETRY_WAITS=(5,20)
+
+def transient(exc):
+    """Errores de red o del servidor que suelen resolverse solos: se reintentan. Un 404 o un cambio
+    de formato no se reintenta."""
+    if isinstance(exc,HTTPError): return exc.code==429 or exc.code>=500
+    return isinstance(exc,(URLError,TimeoutError,ConnectionError))
+
+def retrying(download):
+    """Reintenta una descarga hasta dos veces, con 5 y 20 segundos de espera, ante fallas transitorias."""
+    for wait in (*RETRY_WAITS,None):
+        try: return download()
+        except Exception as exc:
+            if wait is None or not transient(exc): raise
+            time.sleep(wait)
+
+def read_limited(r):
+    content=r.read(20_000_001)
+    if len(content)>20_000_000: raise ValueError('Descarga demasiado grande')
+    return content
+
+USER_AGENT='MonitorInmobiliarioLocal/1.0'
+
+def fetch(url,user_agent=USER_AGENT):
+    """`user_agent=None` usa el de Python: FRED no responde a identificadores que no reconoce."""
+    headers={'Accept':'*/*'}
+    if user_agent: headers['User-Agent']=user_agent
+    def once():
+        request=Request(url,headers=headers)
+        with urlopen(request,timeout=40) as r: return read_limited(r)
+    return retrying(once)
 
 def fetch_json(url):
-    request=Request(url,headers={'User-Agent':'MonitorInmobiliarioLocal/1.0','Accept':'application/json'})
-    with urlopen(request,timeout=40) as r:
-        content=r.read(20_000_001)
-        if len(content)>20_000_000: raise ValueError('Descarga demasiado grande')
-        return json.loads(content),r.headers
+    def once():
+        request=Request(url,headers={'User-Agent':USER_AGENT,'Accept':'application/json'})
+        with urlopen(request,timeout=40) as r: return json.loads(read_limited(r)),r.headers
+    return retrying(once)
 
 def download_wp_posts(s):
     posts=[]; page=1
@@ -305,7 +331,7 @@ def refresh_one(s,old,settings,as_of,now):
         url=s['url']
         if s['format']=='wp_posts': content=download_wp_posts(s)
         elif s['format']=='bcra': content=download_bcra(s,as_of)
-        elif s['format'] in ('json','xls','csv'): content=fetch(url)
+        elif s['format'] in ('json','xls','csv'): content=fetch(url,None if s.get('python_user_agent') else USER_AGENT)
         else:
             links=Links(); links.feed(fetch(s['page']).decode('utf-8'))
             if s['format']=='xlsx': candidates=[u for u in links.links if re.search(r'\.xlsx(?:\?|$)',u,re.I)]
