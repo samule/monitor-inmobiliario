@@ -57,6 +57,28 @@ Charts 9 to 12 were added to compare the monitor with a real-estate video (Augus
 - **12 · Mortgage credit.** Deeds with a mortgage, their share of sales, and the national
   mortgage loan balance (BCRA series 112) in USD and in constant pesos.
 
+## Mortgage traffic light (semáforo)
+
+Above the charts, a traffic light answers whether it is a good moment to take a mortgage.
+Four signals are computed from the monitor data on every weekly run; the fifth is personal:
+
+1. **Salaries in dollars.** RIPTE in blue dollars (history from 2011, including the 2017 peak) against its
+   historical average. Green when 15% or more below (salaries should recover: inflation without devaluation);
+   red when 15% or more above (higher risk of a devaluation).
+2. **Property prices.** Average deviation of the listed price per m² (used and new, 1 to 3 rooms) from its
+   average since 2017. Green at 5% or more below; red at 5% or more above (buying at a peak, as in late 2017).
+3. **Employability.** Chosen by the reader (stable, some risk, high risk) and kept only in that browser.
+   High risk turns the whole light red.
+4. **Mortgage rate vs rental return.** Gross rental yield of a used 2-room flat minus the assumed real UVA
+   rate (`mortgage_rate_pct`). Green with 1 p.p. or more in favour of rent; red if the rent yields less.
+5. **Devaluation in MEP dollars.** 12-month change of the MEP dollar against 12-month IPCBA inflation.
+   Green if the dollar kept up with prices; red if it fell 10% or more behind (accumulated appreciation).
+
+The overall light averages the signals (green 2, yellow 1, red 0): green from 1.4, yellow from 0.8.
+A quarterly heatmap shows how the four data signals would have looked in the past, using today's
+historical averages. Thresholds are in `config/settings.json` under `semaforo`. It is guidance, not
+financial advice.
+
 Chart 7 also shows returns for 1, 2 and 3 rooms with the US 10-year Treasury yield and the
 assumed UVA rate as references. Chart 8 adds a blue-dollar view that starts in 2015.
 There is no public official series for the number of properties listed for sale,

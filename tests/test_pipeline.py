@@ -171,4 +171,27 @@ class PipelineTests(unittest.TestCase):
         for a,b in zip(self.cards[6]['views'][0]['lines'][1]['points'],view['lines'][0]['points'],strict=True):
             self.assertEqual((a[0],a[2]),(b[0],b[2])); self.assertAlmostEqual(a[1],b[1],places=10)
 
+    def test_semaforo_signals_match_independent_calculation(self):
+        sem=m.build_semaforo(self.ds,self.settings); cfg=self.settings['semaforo']
+        ind={i['id']:i for i in sem['indicators']}
+        self.assertEqual(list(ind),['salario','precio','empleo','rentabilidad','devaluacion'])
+        self.assertIsNone(ind['empleo']['status'])
+        # Rentabilidad: igual que la vista de 2 ambientes usados del gráfico 7, menos la tasa supuesta.
+        k=ind['rentabilidad']['period']
+        expected=dict((p[0],p[1]) for p in self.cards[6]['views'][2]['lines'][1]['points'])[k]
+        self.assertAlmostEqual(ind['rentabilidad']['value'],expected-self.settings['mortgage_rate_pct'],places=10)
+        # Devaluación real de 12 meses con dólar MEP e IPCBA.
+        k=ind['devaluacion']['period']; prev=m.shift_month(k,-12); fx=self.ds['fx'][0]; ipc=self.ds['ipc'][0]
+        real=100*((fx[k]['values'][0]/fx[prev]['values'][0])/(ipc[k]['values'][0]/ipc[prev]['values'][0])-1)
+        self.assertAlmostEqual(ind['devaluacion']['value'],real,places=10)
+        # Salario: desvío del RIPTE en dólar blue frente al promedio de la vista blue del gráfico 11.
+        pts=self.cards[10]['views'][1]['lines'][0]['points']; avg=sum(p[1] for p in pts)/len(pts)
+        self.assertAlmostEqual(ind['salario']['average'],avg,places=8)
+        self.assertEqual(m.band_signal(-cfg['salary_band_pct'],cfg['salary_band_pct']),'verde')
+        self.assertEqual(m.band_signal(0,cfg['salary_band_pct']),'amarillo')
+        # Fines de 2017: salarios en dólares y precios por encima del promedio dan rojo.
+        h=sem['history']; j=h['periods'].index('2017-12')
+        self.assertEqual((h['rows']['salario'][j],h['rows']['precio'][j]),('rojo','rojo'))
+        for row in h['rows'].values(): self.assertEqual(len(row),len(h['periods']))
+
 if __name__=='__main__': unittest.main()
