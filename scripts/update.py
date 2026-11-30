@@ -538,6 +538,82 @@ def build_charts(ds,settings):
             raise ValueError('Sin datos para el gráfico '+str(card['id']))
     return c
 
+SIGNALS=('verde','amarillo','rojo')
+
+def band_signal(value,band):
+    """Verde si el valor está `band` o más por debajo de cero, rojo si está `band` o más por encima."""
+    return 'verde' if value<=-band else 'rojo' if value>=band else 'amarillo'
+
+def build_semaforo(ds,settings):
+    """Semáforo para tomar un crédito hipotecario: cuatro señales con datos del monitor y una personal
+    (empleabilidad) que se completa en el navegador. Los niveles se comparan con el promedio de toda
+    la historia disponible; la historia trimestral usa esos mismos promedios (mirada retrospectiva)."""
+    data={s:rows for s,(rows,_) in ds.items()}
+    cfg=settings['semaforo']; fx=data['fx']; fxb=data['fx_blue']; ipc=data['ipc']; wage=data['ripte']; rent=data['rent']
+    rate=settings['mortgage_rate_pct']; area=settings['rent_areas_m2'][1]; start=settings['price_history_start']
+    # 1 · Salario RIPTE en dólar blue (historia desde 2011, incluye el pico de 2017) frente a su promedio.
+    salary={k:wage[k]['values'][0]/fxb[k]['values'][0] for k in wage if usable_fx(fxb,k)}
+    salary_avg=mean(salary.values())
+    salary_dev={k:100*(v/salary_avg-1) for k,v in salary.items()}
+    # 2 · Precio publicado del m², usados y a estrenar de 1 a 3 ambientes, frente a su promedio desde 2017.
+    ids=[f'{t}{i}' for t in ('used','new') for i in range(1,4)]
+    avgs={i:mean(r['values'][0] for k,r in data[i].items() if k>=start) for i in ids}
+    quarters=sorted(set.intersection(*(set(k for k in data[i] if k>=start) for i in ids)))
+    price_dev={k:mean(100*(data[i][k]['values'][0]/avgs[i]-1) for i in ids) for k in quarters}
+    latest_price={i:data[i][quarters[-1]]['values'][0] for i in ids}
+    # 4 · Rendimiento bruto del alquiler de un 2 ambientes usado (como el gráfico 7) menos la tasa real del crédito.
+    yields={}
+    for k,r in data['used2'].items():
+        months=quarter_months(k)
+        if all(m in rent and usable_fx(fx,m) for m in months):
+            yields[k]=100*12*mean(rent[m]['values'][1]/fx[m]['values'][0] for m in months)/(r['values'][0]*area)
+    # 5 · Devaluación real de 12 meses: variación del dólar MEP frente a la inflación (IPCBA).
+    # Antes de la cobertura MEP la historia usa el dólar blue.
+    deval={}; deval_parts={}
+    for k in sorted(ipc):
+        prev=shift_month(k,-12)
+        if prev not in ipc: continue
+        rates=fx if usable_fx(fx,k) and usable_fx(fx,prev) else fxb if usable_fx(fxb,k) and usable_fx(fxb,prev) else None
+        if rates is None: continue
+        d=rates[k]['values'][0]/rates[prev]['values'][0]-1; i=ipc[k]['values'][0]/ipc[prev]['values'][0]-1
+        deval[k]=100*((1+d)/(1+i)-1); deval_parts[k]=(100*d,100*i,'MEP' if rates is fx else 'blue')
+    if not (salary and quarters and yields and deval): raise ValueError('Sin datos para el semáforo')
+    def yield_signal(spread): return 'verde' if spread>=cfg['yield_spread_pp'] else 'rojo' if spread<0 else 'amarillo'
+    def deval_signal(real): return 'verde' if real>=0 else 'rojo' if real<=-cfg['real_fx_band_pct'] else 'amarillo'
+    sk=max(salary); pk=quarters[-1]; yk=max(yields); dk=max(k for k in deval if deval_parts[k][2]=='MEP')
+    d,i,_=deval_parts[dk]
+    indicators=[
+        {'id':'salario','title':'Salarios en dólares','period':sk,'frequency':'Mensual','status':band_signal(salary_dev[sk],cfg['salary_band_pct']),
+         'value':salary_dev[sk],'unit':'%','current':salary[sk],'average':salary_avg,'value_unit':'USD por mes','sources':['ripte','fx'],
+         'rule':f"Verde si el RIPTE en dólares está {fmt_pct(cfg['salary_band_pct'])} o más por debajo de su promedio histórico; rojo si está {fmt_pct(cfg['salary_band_pct'])} o más por encima.",
+         'why':'Con salarios en dólares bajos lo esperable es que suban: más inflación que devaluación, y la cuota UVA acompaña a sueldos que se recuperan. Con salarios en dólares altos aumenta la chance de una devaluación con más inflación que suba de sueldos, como en 2018.'},
+        {'id':'precio','title':'Precio de las propiedades','period':pk,'frequency':'Trimestral','status':band_signal(price_dev[pk],cfg['price_band_pct']),
+         'value':price_dev[pk],'unit':'%','current':mean(latest_price.values()),'average':mean(avgs.values()),'value_unit':'USD / m²','sources':ids,
+         'rule':f"Desvío promedio del m² publicado (usados y a estrenar, 1 a 3 ambientes) frente a su promedio desde {start[:4]}. Verde con {fmt_pct(cfg['price_band_pct'])} o más por debajo; rojo con {fmt_pct(cfg['price_band_pct'])} o más por encima.",
+         'why':'Comprar en un pico de precios, como a fines de 2017, aumenta la probabilidad de que la propiedad valga menos que la deuda si después los precios bajan.'},
+        {'id':'empleo','title':'Tu empleabilidad','status':None,'personal':True,
+         'rule':'Señal personal: no hay un dato público que la mida. Elegí tu situación; se guarda sólo en este navegador.',
+         'why':'Es un factor transversal: si hay riesgo de perder el trabajo, aumenta la probabilidad de tener que vender en un momento desfavorable.'},
+        {'id':'rentabilidad','title':'Tasa del crédito vs. alquiler','period':yk,'frequency':'Trimestral','status':yield_signal(yields[yk]-rate),
+         'value':yields[yk]-rate,'unit':'p.p.','current':yields[yk],'average':rate,'value_unit':'% anual','sources':['used2','rent','fx'],
+         'rule':f"Rendimiento bruto del alquiler de un 2 ambientes usado menos la tasa real supuesta del crédito UVA ({fmt_pct(rate)}). Verde con {fmt_pct(cfg['yield_spread_pp']).replace('%',' p.p.')} o más a favor del alquiler; rojo si el alquiler rinde menos que la tasa.",
+         'why':'Si el alquiler rinde más que la tasa real del crédito (por ejemplo 6% contra 4,5%), endeudarse para comprar es coherente: es más barato pagar el crédito que alquilar lo mismo.'},
+        {'id':'devaluacion','title':'Devaluación en dólar MEP','period':dk,'frequency':'Mensual','status':deval_signal(deval[dk]),
+         'value':deval[dk],'unit':'%','current':d,'average':i,'value_unit':'% en 12 meses','sources':['fx','ipc'],
+         'rule':f"Variación del dólar MEP en 12 meses frente a la inflación (IPCBA). Verde si el dólar subió al menos como los precios; rojo si quedó {fmt_pct(cfg['real_fx_band_pct'])} o más atrás.",
+         'why':'Si el dólar sube mucho menos que los precios, el atraso cambiario se acumula y crece el riesgo de un salto devaluatorio que dispare la inflación y la cuota UVA por encima de los sueldos.'},
+    ]
+    periods=[k for k in sorted(set(quarters)|set(yields)) if k>=start]
+    history={'periods':periods,'rows':{
+        'salario':[band_signal(salary_dev[k],cfg['salary_band_pct']) if k in salary_dev else None for k in periods],
+        'precio':[band_signal(price_dev[k],cfg['price_band_pct']) if k in price_dev else None for k in periods],
+        'rentabilidad':[yield_signal(yields[k]-rate) if k in yields else None for k in periods],
+        'devaluacion':[deval_signal(deval[k]) if k in deval else None for k in periods]},
+        'values':{'salario':[salary_dev.get(k) for k in periods],'precio':[price_dev.get(k) for k in periods],
+                  'rentabilidad':[yields[k]-rate if k in yields else None for k in periods],'devaluacion':[deval.get(k) for k in periods]},
+        'blue_until':max((k for k in deval if deval_parts[k][2]=='blue' and k in periods),default=None)}
+    return {'indicators':indicators,'history':history,'settings':cfg}
+
 def atomic_json(path,value):
     path.parent.mkdir(parents=True,exist_ok=True)
     tmp=path.with_suffix(path.suffix+'.tmp')
@@ -580,7 +656,7 @@ def main():
     ds['fx_blue']=({k:v for k,v in blue.items() if k<as_of.strftime('%Y-%m')},'Cotización vendedora · '+settings['long_exchange_rate'])
     cards=build_charts(ds,settings)
     failures=[sid for sid,m in manifest.items() if m.get('status')=='no se pudo actualizar']
-    report={'generated_at':now_text,'as_of':as_of.isoformat(),'refresh_requested':args.refresh,'settings':settings,'sources':manifest,'cards':cards,'refresh_failures':failures}
+    report={'generated_at':now_text,'as_of':as_of.isoformat(),'refresh_requested':args.refresh,'settings':settings,'sources':manifest,'cards':cards,'semaforo':build_semaforo(ds,settings),'refresh_failures':failures}
     atomic_json(ROOT/'data/processed/series.json',{sid:{'title':title,'records':rows} for sid,(rows,title) in ds.items()})
     atomic_json(ROOT/'data/processed/report.json',report)
     folder=ROOT/'output'; folder.mkdir(exist_ok=True)
@@ -595,9 +671,12 @@ def main():
     rendered=template.replace('REPORT_PAYLOAD',payload)
     (folder/'index.html.tmp').write_text(rendered)
     (folder/'index.html.tmp').replace(folder/'index.html')
+    sem_payload=json.dumps({'generated_at':now_text,'as_of':as_of.isoformat(),'semaforo':report['semaforo']},ensure_ascii=False,allow_nan=False).replace('<','\\u003c')
+    (folder/'semaforo.html.tmp').write_text((ROOT/'templates/semaforo.html').read_text().replace('REPORT_PAYLOAD',sem_payload))
+    (folder/'semaforo.html.tmp').replace(folder/'semaforo.html')
     run_id=now.strftime('%Y%m%d-%H%M%S-%f')
     atomic_json(ROOT/'data/runs'/(run_id+'.json'),{'generated_at':now_text,'as_of':as_of.isoformat(),'refresh_requested':args.refresh,'failures':failures,'source_hashes':{k:v['sha256'] for k,v in manifest.items()}})
-    print(f'Generados {len(cards)} gráficos: '+str(folder/'index.html'))
+    print(f'Generados {len(cards)} gráficos y el semáforo: '+str(folder/'index.html')+', '+str(folder/'semaforo.html'))
     print('Períodos: '+', '.join(sid+' '+max(rows) for sid,(rows,_) in ds.items()))
     if failures:
         print('AVISO: se conservaron originales anteriores para: '+', '.join(failures),file=sys.stderr)

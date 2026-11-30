@@ -17,5 +17,11 @@
   "mortgage_years": 20,
   "mortgage_ltv": 0.75,
   "uva_base": "2016-04",
-  "deeds_tolerance": 0.05
+  "deeds_tolerance": 0.05,
+  "semaforo": {
+    "salary_band_pct": 15,
+    "price_band_pct": 5,
+    "yield_spread_pp": 1,
+    "real_fx_band_pct": 10
+  }
 }

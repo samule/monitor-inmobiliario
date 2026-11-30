@@ -16,12 +16,13 @@ def main():
     if expected not in content:
         raise ValueError('Check the source file links before publishing.')
     content=content.replace(expected,'href="${esc(s.path)}"')
-    if '/Users/' in content:
+    if '/Users/' in content or '/Users/' in (ROOT/'output/semaforo.html').read_text():
         raise ValueError('The report contains a local computer path.')
     target=ROOT/'_site'; target.mkdir(exist_ok=True)
     for dest in [target,ROOT]:
         (dest/'index.html').write_text(content)
         shutil.copy2(ROOT/'output/series.csv',dest/'series.csv')
+        shutil.copy2(ROOT/'output/semaforo.html',dest/'semaforo.html')
     (target/'.nojekyll').write_text('')
     for source in report['sources'].values():
         relative=Path(source['path'])
