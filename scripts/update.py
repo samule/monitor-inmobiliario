@@ -671,9 +671,12 @@ def main():
     rendered=template.replace('REPORT_PAYLOAD',payload)
     (folder/'index.html.tmp').write_text(rendered)
     (folder/'index.html.tmp').replace(folder/'index.html')
+    sem_payload=json.dumps({'generated_at':now_text,'as_of':as_of.isoformat(),'semaforo':report['semaforo']},ensure_ascii=False,allow_nan=False).replace('<','\\u003c')
+    (folder/'semaforo.html.tmp').write_text((ROOT/'templates/semaforo.html').read_text().replace('REPORT_PAYLOAD',sem_payload))
+    (folder/'semaforo.html.tmp').replace(folder/'semaforo.html')
     run_id=now.strftime('%Y%m%d-%H%M%S-%f')
     atomic_json(ROOT/'data/runs'/(run_id+'.json'),{'generated_at':now_text,'as_of':as_of.isoformat(),'refresh_requested':args.refresh,'failures':failures,'source_hashes':{k:v['sha256'] for k,v in manifest.items()}})
-    print(f'Generados {len(cards)} gráficos: '+str(folder/'index.html'))
+    print(f'Generados {len(cards)} gráficos y el semáforo: '+str(folder/'index.html')+', '+str(folder/'semaforo.html'))
     print('Períodos: '+', '.join(sid+' '+max(rows) for sid,(rows,_) in ds.items()))
     if failures:
         print('AVISO: se conservaron originales anteriores para: '+', '.join(failures),file=sys.stderr)
