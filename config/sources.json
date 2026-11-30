@@ -180,6 +180,7 @@
     "page": "https://fred.stlouisfed.org/series/GS10",
     "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GS10",
     "provider": "Reserva Federal de St. Louis (FRED)",
-    "format": "csv"
+    "format": "csv",
+    "python_user_agent": true
   }
 ]
