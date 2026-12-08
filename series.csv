@@ -5511,6 +5511,7 @@
 10,"Cuota, alquiler y salario · base 2016-04 = 100",Cuota de un crédito UVA,2026-08,14609.43307215198,Índice,False
 10,"Cuota, alquiler y salario · base 2016-04 = 100",Cuota de un crédito UVA,2026-09,14903.749882816162,Índice,False
 10,"Cuota, alquiler y salario · base 2016-04 = 100",Cuota de un crédito UVA,2026-10,15170.0874267034,Índice,False
+10,"Cuota, alquiler y salario · base 2016-04 = 100",Cuota de un crédito UVA,2026-11,15451.776506984157,Índice,False
 10,"Cuota, alquiler y salario · base 2016-04 = 100",Alquiler 2 ambientes,2016-04,100.0,Índice,False
 10,"Cuota, alquiler y salario · base 2016-04 = 100",Alquiler 2 ambientes,2016-05,107.78461997640613,Índice,False
 10,"Cuota, alquiler y salario · base 2016-04 = 100",Alquiler 2 ambientes,2016-06,108.4615223384431,Índice,False
@@ -7494,7 +7495,8 @@
 12,Saldo de préstamos hipotecarios · USD MEP,Saldo,2026-07,5415.713197274253,USD millones,False
 12,Saldo de préstamos hipotecarios · USD MEP,Saldo,2026-08,5636.200839552239,USD millones,False
 12,Saldo de préstamos hipotecarios · USD MEP,Saldo,2026-09,5920.705653021442,USD millones,False
-12,Saldo de préstamos hipotecarios · USD MEP,Saldo,2026-10,6189.099843147602,USD millones,False
+12,Saldo de préstamos hipotecarios · USD MEP,Saldo,2026-10,6189.499098465191,USD millones,False
+12,Saldo de préstamos hipotecarios · USD MEP,Saldo,2026-11,6206.821681769097,USD millones,False
 12,Saldo real · ARS de 2026-10,Saldo,2012-07,12826439.142222406,ARS millones a precios constantes,False
 12,Saldo real · ARS de 2026-10,Saldo,2012-08,12862970.167323997,ARS millones a precios constantes,False
 12,Saldo real · ARS de 2026-10,Saldo,2012-09,12930139.643703282,ARS millones a precios constantes,False
@@ -7666,4 +7668,4 @@
 12,Saldo real · ARS de 2026-10,Saldo,2026-07,8709163.646510534,ARS millones a precios constantes,False
 12,Saldo real · ARS de 2026-10,Saldo,2026-08,8958533.50727875,ARS millones a precios constantes,False
 12,Saldo real · ARS de 2026-10,Saldo,2026-09,9286567.247658197,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2026-10,9595496.0,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-10,Saldo,2026-10,9596115.0,ARS millones a precios constantes,False
