@@ -281,17 +281,17 @@
 1,Evolución frente a la inflación,Gastos generales,2026-10,2732.079735070258,Índice · ene 2021 = 100,True
 1,Evolución frente a la inflación,IPCBA,2021-01,100.00000000000001,Índice · ene 2021 = 100,False
 1,Evolución frente a la inflación,IPCBA,2021-02,102.85008961010887,Índice · ene 2021 = 100,False
-1,Evolución frente a la inflación,IPCBA,2021-03,106.84942014937344,Índice · ene 2021 = 100,False
-1,Evolución frente a la inflación,IPCBA,2021-04,111.15000801958175,Índice · ene 2021 = 100,False
-1,Evolución frente a la inflación,IPCBA,2021-05,115.15631210817371,Índice · ene 2021 = 100,False
-1,Evolución frente a la inflación,IPCBA,2021-06,118.85229325169632,Índice · ene 2021 = 100,False
-1,Evolución frente a la inflación,IPCBA,2021-07,122.35440972391719,Índice · ene 2021 = 100,False
-1,Evolución frente a la inflación,IPCBA,2021-08,125.92277491474837,Índice · ene 2021 = 100,False
-1,Evolución frente a la inflación,IPCBA,2021-09,130.18640297352144,Índice · ene 2021 = 100,False
-1,Evolución frente a la inflación,IPCBA,2021-10,134.99257316996633,Índice · ene 2021 = 100,False
-1,Evolución frente a la inflación,IPCBA,2021-11,138.37962607828507,Índice · ene 2021 = 100,False
-1,Evolución frente a la inflación,IPCBA,2021-12,143.69347066576478,Índice · ene 2021 = 100,False
-1,Evolución frente a la inflación,IPCBA,2022-01,149.4787271877768,Índice · ene 2021 = 100,False
+1,Evolución frente a la inflación,IPCBA,2021-03,106.84942014937346,Índice · ene 2021 = 100,False
+1,Evolución frente a la inflación,IPCBA,2021-04,111.15000801958176,Índice · ene 2021 = 100,False
+1,Evolución frente a la inflación,IPCBA,2021-05,115.1563121081737,Índice · ene 2021 = 100,False
+1,Evolución frente a la inflación,IPCBA,2021-06,118.85229325169628,Índice · ene 2021 = 100,False
+1,Evolución frente a la inflación,IPCBA,2021-07,122.35440972391663,Índice · ene 2021 = 100,False
+1,Evolución frente a la inflación,IPCBA,2021-08,125.92277491474802,Índice · ene 2021 = 100,False
+1,Evolución frente a la inflación,IPCBA,2021-09,130.18640297352138,Índice · ene 2021 = 100,False
+1,Evolución frente a la inflación,IPCBA,2021-10,134.99257316996574,Índice · ene 2021 = 100,False
+1,Evolución frente a la inflación,IPCBA,2021-11,138.37962607828555,Índice · ene 2021 = 100,False
+1,Evolución frente a la inflación,IPCBA,2021-12,143.6934706657643,Índice · ene 2021 = 100,False
+1,Evolución frente a la inflación,IPCBA,2022-01,149.478727187777,Índice · ene 2021 = 100,False
 1,Evolución frente a la inflación,IPCBA,2022-02,155.5805828492528,Índice · ene 2021 = 100,False
 1,Evolución frente a la inflación,IPCBA,2022-03,164.69110302076595,Índice · ene 2021 = 100,False
 1,Evolución frente a la inflación,IPCBA,2022-04,173.3539615105447,Índice · ene 2021 = 100,False
@@ -1597,121 +1597,121 @@
 3,Oferta de alquileres,3 ambientes,2026-08,38059.13,m²,False
 3,Oferta de alquileres,3 ambientes,2026-09,41045.06999999999,m²,True
 3,Oferta de alquileres,3 ambientes,2026-10,44808.399999999994,m²,True
-4,Alquiler real,1 ambiente,2012-07,745967.8231106433,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2012-08,731042.8019106833,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2012-07,745967.8231106431,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2012-08,731042.8019106836,ARS a precios constantes,False
 4,Alquiler real,1 ambiente,2012-09,745513.8422693117,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2012-10,746517.8887195404,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2012-11,728116.2302443784,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2012-12,734154.8831502437,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2013-01,708297.7180665092,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2013-02,739636.4191008552,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2013-03,704674.4902947363,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2013-04,731432.2136364836,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2013-05,736324.156677404,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2013-06,723781.5334386751,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2013-07,729645.3365145234,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2013-08,712938.1103356313,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2013-09,718461.4529409515,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2013-10,704627.5304198276,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2013-11,687983.5978928129,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2012-10,746517.8887195402,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2012-11,728116.2302443787,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2012-12,734154.8831502438,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2013-01,708297.7180665089,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2013-02,739636.4191008555,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2013-03,704674.4902947366,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2013-04,731432.2136364834,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2013-05,736324.1566774037,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2013-06,723781.533438675,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2013-07,729645.336514523,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2013-08,712938.1103356315,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2013-09,718461.4529409518,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2013-10,704627.5304198274,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2013-11,687983.5978928128,ARS a precios constantes,False
 4,Alquiler real,1 ambiente,2013-12,686505.1264786613,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2014-01,680214.3766951548,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2014-02,667163.3078123269,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2014-03,673420.3643262318,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2014-04,656707.9714036061,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2014-05,650003.120546433,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2014-06,667219.4883913449,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2014-07,672634.5466302661,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2014-01,680214.376695155,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2014-02,667163.3078123268,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2014-03,673420.3643262299,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2014-04,656707.9714036034,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2014-05,650003.1205464337,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2014-06,667219.4883913478,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2014-07,672634.5466302668,ARS a precios constantes,False
 4,Alquiler real,1 ambiente,2014-08,660448.9565874742,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2014-09,659049.2701880154,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2014-10,647499.1375389128,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2014-11,655290.0778868446,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2014-12,656774.1214496292,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2015-01,641788.924447473,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2015-02,658911.1535930416,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2015-03,665316.3040660423,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2015-04,659347.203346629,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2015-05,669575.9336966997,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2015-06,669543.631575019,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2015-07,683220.9103460949,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2015-08,647892.5421793041,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2015-09,701547.3928188187,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2015-10,660561.6686249236,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2015-11,689715.8412789282,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2015-12,701862.715975892,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2016-01,712710.1401663824,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2016-02,690688.2095495344,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2016-03,671409.5393839933,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2016-04,642080.8188584569,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2016-05,652746.8797579455,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2016-06,632990.9126351135,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2016-07,629453.6434047212,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2016-08,655209.7313161248,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2016-09,687068.9715956857,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2016-10,661427.4052500918,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2016-11,648818.7099487911,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2016-12,654510.5264335221,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2017-01,666459.5216552755,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2017-02,675713.4570656207,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2017-03,681122.2356286811,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2017-04,681085.516771734,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2017-05,679208.1358790749,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2017-06,688209.5438134061,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2017-07,675047.4338770638,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2017-08,690831.4598245936,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2017-09,704207.1440385159,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2017-10,724388.7858478073,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2017-11,720071.7288941592,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2014-09,659049.2701880166,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2014-10,647499.1375389119,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2014-11,655290.0778868421,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2014-12,656774.1214496271,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2015-01,641788.9244474729,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2015-02,658911.15359304,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2015-03,665316.3040660409,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2015-04,659347.2033466268,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2015-05,669575.933696699,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2015-06,669543.6315750172,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2015-07,683220.9103460972,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2015-08,647892.5421793023,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2015-09,701547.392818821,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2015-10,660561.6686249214,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2015-11,689715.8412789293,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2015-12,701862.7159758928,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2016-01,712710.1401663807,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2016-02,690688.2095495343,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2016-03,671409.5393839922,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2016-04,642080.8188584559,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2016-05,652746.8797579462,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2016-06,632990.912635113,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2016-07,629453.6434047221,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2016-08,655209.7313161232,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2016-09,687068.971595685,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2016-10,661427.4052500922,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2016-11,648818.7099487915,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2016-12,654510.5264335216,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2017-01,666459.5216552758,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2017-02,675713.4570656209,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2017-03,681122.2356286822,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2017-04,681085.5167717343,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2017-05,679208.135879074,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2017-06,688209.5438134067,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2017-07,675047.4338770643,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2017-08,690831.4598245934,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2017-09,704207.1440385168,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2017-10,724388.7858478072,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2017-11,720071.7288941594,ARS a precios constantes,False
 4,Alquiler real,1 ambiente,2017-12,702442.3553086047,ARS a precios constantes,False
 4,Alquiler real,1 ambiente,2018-01,734529.8973161353,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2018-02,707329.6642357322,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2018-03,730518.4314125126,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2018-04,736662.4386974759,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2018-05,714501.8380384325,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2018-06,716278.9201207834,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2018-07,696973.2935118478,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2018-08,700776.6408356025,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2018-09,685666.2921241412,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2018-10,671786.0623487972,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2018-11,665895.0508239921,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2018-12,645508.1021282506,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2018-02,707329.6642357326,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2018-03,730518.4314125136,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2018-04,736662.4386974771,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2018-05,714501.8380384326,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2018-06,716278.9201207825,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2018-07,696973.2935118468,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2018-08,700776.6408356031,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2018-09,685666.2921241422,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2018-10,671786.0623487971,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2018-11,665895.0508239918,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2018-12,645508.1021282501,ARS a precios constantes,False
 4,Alquiler real,1 ambiente,2019-01,651546.2410400503,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2019-02,645188.1034852255,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2019-03,635681.7773482259,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2019-04,631413.6248859763,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2019-05,622566.0510564016,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2019-06,625366.6824446744,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2019-07,622413.197897262,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2019-02,645188.1034852251,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2019-03,635681.7773482262,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2019-04,631413.624885976,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2019-05,622566.051056401,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2019-06,625366.6824446745,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2019-07,622413.1978972615,ARS a precios constantes,False
 4,Alquiler real,1 ambiente,2019-08,622414.4910938103,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2019-09,603083.165197204,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2019-10,607729.940645401,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2019-11,590611.8355488396,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2019-12,585418.7805558869,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2019-09,603083.1651972043,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2019-10,607729.9406454012,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2019-11,590611.8355488392,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2019-12,585418.7805558864,ARS a precios constantes,False
 4,Alquiler real,1 ambiente,2020-01,594123.6777209074,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2020-02,600311.6374908442,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2020-03,574798.5138596973,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2020-04,563127.2081959458,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2020-05,610638.3107711929,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2020-06,626653.773993601,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2020-07,654201.2719198202,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2020-08,669621.8263312972,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2020-09,688213.3270208617,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2020-10,695517.3887189017,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2020-11,699571.4482298234,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2020-02,600311.6374908439,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2020-03,574798.5138596974,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2020-04,563127.2081959457,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2020-05,610638.3107711931,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2020-06,626653.7739936013,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2020-07,654201.2719198206,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2020-08,669621.826331297,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2020-09,688213.327020862,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2020-10,695517.388718902,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2020-11,699571.4482298235,ARS a precios constantes,False
 4,Alquiler real,1 ambiente,2020-12,692700.1079619658,ARS a precios constantes,False
 4,Alquiler real,1 ambiente,2021-01,685363.3909981865,ARS a precios constantes,False
 4,Alquiler real,1 ambiente,2021-02,697673.164522043,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2021-03,698797.5132554749,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2021-04,702479.6914498328,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2021-05,703588.1288465402,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2021-06,699598.1133183206,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2021-07,705796.2000319592,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2021-08,706184.800156273,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2021-09,700295.8981126035,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2021-10,697823.8779359867,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2021-11,697735.1210358953,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2021-12,701266.1443115942,ARS a precios constantes,False
-4,Alquiler real,1 ambiente,2022-01,710665.8679716723,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2021-03,698797.5132554747,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2021-04,702479.6914498326,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2021-05,703588.1288465403,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2021-06,699598.1133183208,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2021-07,705796.2000319624,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2021-08,706184.8001562749,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2021-09,700295.8981126037,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2021-10,697823.8779359898,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2021-11,697735.1210358929,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2021-12,701266.1443115966,ARS a precios constantes,False
+4,Alquiler real,1 ambiente,2022-01,710665.8679716714,ARS a precios constantes,False
 4,Alquiler real,1 ambiente,2022-02,732335.5278908216,ARS a precios constantes,False
 4,Alquiler real,1 ambiente,2022-03,710640.9679907616,ARS a precios constantes,False
 4,Alquiler real,1 ambiente,2022-04,720325.5917072393,ARS a precios constantes,False
@@ -1769,121 +1769,121 @@
 4,Alquiler real,1 ambiente,2026-08,620224.5633077294,ARS a precios constantes,True
 4,Alquiler real,1 ambiente,2026-09,611444.4048860203,ARS a precios constantes,True
 4,Alquiler real,1 ambiente,2026-10,610086.49236,ARS a precios constantes,True
-4,Alquiler real,2 ambientes,2012-07,1018177.1249755756,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2012-08,983684.2407384556,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2012-07,1018177.1249755754,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2012-08,983684.240738456,ARS a precios constantes,False
 4,Alquiler real,2 ambientes,2012-09,991272.3839167386,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2012-10,999743.9106710566,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2012-11,959640.8800578091,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2012-12,986602.0673669451,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2013-01,962423.0331634022,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2013-02,968482.5852825268,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2013-03,980376.8278309671,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2013-04,986430.4904926566,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2013-05,972544.9168913781,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2013-06,967659.9978189154,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2013-07,983739.9619558475,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2013-08,952934.7256280255,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2013-09,956078.2916407957,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2013-10,935605.9931480592,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2013-11,940466.726390362,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2012-10,999743.9106710564,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2012-11,959640.8800578094,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2012-12,986602.0673669453,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2013-01,962423.0331634018,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2013-02,968482.585282527,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2013-03,980376.8278309675,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2013-04,986430.4904926562,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2013-05,972544.9168913779,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2013-06,967659.9978189153,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2013-07,983739.961955847,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2013-08,952934.725628026,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2013-09,956078.2916407961,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2013-10,935605.993148059,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2013-11,940466.7263903618,ARS a precios constantes,False
 4,Alquiler real,2 ambientes,2013-12,935021.9634031948,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2014-01,889889.9255572561,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2014-02,895487.001664832,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2014-03,893398.9944488291,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2014-04,894637.4545995669,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2014-05,868423.770709929,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2014-06,908909.3230824135,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2014-07,883069.5905957372,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2014-01,889889.9255572563,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2014-02,895487.0016648319,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2014-03,893398.9944488265,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2014-04,894637.4545995631,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2014-05,868423.7707099299,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2014-06,908909.3230824175,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2014-07,883069.5905957381,ARS a precios constantes,False
 4,Alquiler real,2 ambientes,2014-08,875870.6259079404,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2014-09,882804.337291143,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2014-10,864719.8342464694,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2014-11,861517.5239424416,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2014-12,879673.3766362957,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2015-01,858684.2522872348,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2015-02,866918.5877158445,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2015-03,880688.1606886304,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2015-04,885811.9453744411,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2015-05,958441.1269939555,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2015-06,975248.5860972191,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2015-07,976368.9292141332,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2015-08,965399.5484557452,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2015-09,981328.192463399,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2015-10,933274.3680464738,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2015-11,997928.058708441,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2015-12,953173.3846318357,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2016-01,962290.9159239805,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2016-02,947190.8128763651,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2016-03,939516.1732140431,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2016-04,883857.8479375648,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2016-05,907003.1324277684,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2016-06,884204.1983033716,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2016-07,898739.7217477154,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2016-08,945083.0238993928,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2016-09,940962.1070959216,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2016-10,921625.6636613702,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2016-11,915102.8059300615,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2016-12,913356.4921002752,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2017-01,910361.7345303048,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2017-02,918580.3375516238,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2017-03,917950.1805994892,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2017-04,919520.3862096124,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2017-05,931970.0221983329,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2017-06,941202.4223708237,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2017-07,934599.9635787152,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2017-08,948815.7897411807,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2017-09,979825.2149196158,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2017-10,998355.1253294593,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2017-11,967667.384948688,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2014-09,882804.3372911445,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2014-10,864719.8342464681,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2014-11,861517.5239424381,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2014-12,879673.3766362928,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2015-01,858684.2522872345,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2015-02,866918.5877158423,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2015-03,880688.1606886286,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2015-04,885811.9453744382,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2015-05,958441.1269939545,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2015-06,975248.5860972167,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2015-07,976368.9292141364,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2015-08,965399.5484557428,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2015-09,981328.1924634023,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2015-10,933274.3680464707,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2015-11,997928.0587084425,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2015-12,953173.3846318368,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2016-01,962290.9159239783,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2016-02,947190.812876365,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2016-03,939516.1732140416,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2016-04,883857.8479375634,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2016-05,907003.1324277695,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2016-06,884204.1983033709,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2016-07,898739.7217477167,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2016-08,945083.0238993905,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2016-09,940962.1070959207,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2016-10,921625.6636613706,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2016-11,915102.8059300621,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2016-12,913356.4921002745,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2017-01,910361.7345303054,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2017-02,918580.3375516243,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2017-03,917950.1805994908,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2017-04,919520.3862096127,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2017-05,931970.0221983317,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2017-06,941202.4223708245,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2017-07,934599.9635787157,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2017-08,948815.7897411805,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2017-09,979825.214919617,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2017-10,998355.1253294591,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2017-11,967667.3849486883,ARS a precios constantes,False
 4,Alquiler real,2 ambientes,2017-12,956553.1180028016,ARS a precios constantes,False
 4,Alquiler real,2 ambientes,2018-01,981810.5271056083,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2018-02,973477.7880845288,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2018-03,971051.9376685668,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2018-04,978138.4162647376,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2018-02,973477.7880845293,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2018-03,971051.9376685683,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2018-04,978138.4162647391,ARS a precios constantes,False
 4,Alquiler real,2 ambientes,2018-05,970435.3390874882,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2018-06,969241.0485111462,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2018-07,970468.0043798275,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2018-08,949250.6446948234,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2018-09,925601.9019364952,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2018-10,883017.4002574628,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2018-11,871063.4512875046,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2018-12,853956.4481868311,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2018-06,969241.0485111449,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2018-07,970468.0043798261,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2018-08,949250.6446948242,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2018-09,925601.9019364965,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2018-10,883017.4002574626,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2018-11,871063.4512875042,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2018-12,853956.4481868304,ARS a precios constantes,False
 4,Alquiler real,2 ambientes,2019-01,854361.0200608536,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2019-02,864763.3040613867,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2019-03,851544.4291236034,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2019-04,826617.2702219249,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2019-05,813702.25852247,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2019-06,824920.4178705482,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2019-07,820803.7138510273,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2019-08,832245.8740941867,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2019-09,798455.3987158616,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2019-10,792927.9783557659,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2019-11,777763.1558256047,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2019-12,765373.9855954765,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2019-02,864763.3040613862,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2019-03,851544.4291236037,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2019-04,826617.2702219244,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2019-05,813702.2585224693,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2019-06,824920.4178705486,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2019-07,820803.7138510265,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2019-08,832245.8740941868,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2019-09,798455.3987158621,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2019-10,792927.9783557663,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2019-11,777763.1558256041,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2019-12,765373.9855954758,ARS a precios constantes,False
 4,Alquiler real,2 ambientes,2020-01,776429.4012132399,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2020-02,754293.9332840669,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2020-03,773755.0082225598,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2020-04,740898.1695046036,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2020-05,801418.5589607215,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2020-06,800581.232446118,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2020-07,874592.515923657,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2020-08,902115.2645568664,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2020-09,916876.4715794949,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2020-10,920801.2566546311,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2020-11,920467.2136481932,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2020-02,754293.9332840665,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2020-03,773755.0082225599,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2020-04,740898.1695046034,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2020-05,801418.5589607218,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2020-06,800581.2324461185,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2020-07,874592.5159236576,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2020-08,902115.2645568661,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2020-09,916876.4715794955,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2020-10,920801.2566546316,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2020-11,920467.2136481934,ARS a precios constantes,False
 4,Alquiler real,2 ambientes,2020-12,899795.648945738,ARS a precios constantes,False
 4,Alquiler real,2 ambientes,2021-01,897120.052076597,ARS a precios constantes,False
 4,Alquiler real,2 ambientes,2021-02,906605.9379153396,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2021-03,929871.366522379,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2021-04,931632.8048384297,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2021-05,936598.8715068556,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2021-06,932253.9174819543,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2021-07,948683.4770685908,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2021-08,954033.5147450881,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2021-09,944115.1787701375,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2021-10,938920.600231372,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2021-11,940860.1875350432,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2021-12,947585.6572772568,ARS a precios constantes,False
-4,Alquiler real,2 ambientes,2022-01,944834.0805501257,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2021-03,929871.3665223788,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2021-04,931632.8048384296,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2021-05,936598.8715068557,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2021-06,932253.9174819548,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2021-07,948683.4770685951,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2021-08,954033.5147450907,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2021-09,944115.1787701378,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2021-10,938920.6002313761,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2021-11,940860.18753504,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2021-12,947585.6572772602,ARS a precios constantes,False
+4,Alquiler real,2 ambientes,2022-01,944834.0805501244,ARS a precios constantes,False
 4,Alquiler real,2 ambientes,2022-02,958027.2879941787,ARS a precios constantes,False
 4,Alquiler real,2 ambientes,2022-03,988673.9637332169,ARS a precios constantes,False
 4,Alquiler real,2 ambientes,2022-04,983811.9218957594,ARS a precios constantes,False
@@ -1941,121 +1941,121 @@
 4,Alquiler real,2 ambientes,2026-08,842409.341901685,ARS a precios constantes,True
 4,Alquiler real,2 ambientes,2026-09,826323.0775250176,ARS a precios constantes,True
 4,Alquiler real,2 ambientes,2026-10,825180.4494729999,ARS a precios constantes,True
-4,Alquiler real,3 ambientes,2012-07,1616251.5495974242,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2012-08,1575717.801539473,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2012-07,1616251.5495974238,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2012-08,1575717.801539474,ARS a precios constantes,False
 4,Alquiler real,3 ambientes,2012-09,1570144.7652389107,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2012-10,1558493.1884597188,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2012-11,1492654.4428466975,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2012-12,1525968.8809518432,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2013-01,1441077.3991872694,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2013-02,1475081.5513320076,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2013-03,1481361.72536023,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2013-04,1584067.9351318611,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2013-05,1497995.2933959109,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2013-06,1485409.0566069202,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2013-07,1502683.771631661,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2013-08,1443768.359416478,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2013-09,1450961.5620616511,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2013-10,1473477.056320767,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2013-11,1482698.4481673606,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2012-10,1558493.1884597184,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2012-11,1492654.442846698,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2012-12,1525968.8809518437,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2013-01,1441077.3991872687,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2013-02,1475081.5513320079,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2013-03,1481361.7253602305,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2013-04,1584067.9351318607,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2013-05,1497995.2933959106,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2013-06,1485409.05660692,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2013-07,1502683.7716316604,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2013-08,1443768.3594164788,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2013-09,1450961.5620616516,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2013-10,1473477.0563207665,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2013-11,1482698.4481673604,ARS a precios constantes,False
 4,Alquiler real,3 ambientes,2013-12,1399119.7230001981,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2014-01,1303778.1445089504,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2014-02,1358480.4848031567,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2014-03,1365549.267864023,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2014-04,1402736.3720614635,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2014-05,1308916.5036836737,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2014-06,1374424.7167283231,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2014-07,1354930.639099852,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2014-01,1303778.1445089509,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2014-02,1358480.4848031565,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2014-03,1365549.2678640194,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2014-04,1402736.372061458,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2014-05,1308916.503683675,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2014-06,1374424.7167283292,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2014-07,1354930.6390998533,ARS a precios constantes,False
 4,Alquiler real,3 ambientes,2014-08,1323187.051484685,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2014-09,1325309.8923329464,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2014-10,1387171.6009481016,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2014-11,1355276.188811672,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2014-12,1428754.134825961,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2015-01,1416625.5515511574,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2015-02,1373321.9732648572,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2015-03,1402883.76130974,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2015-04,1390517.3967303312,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2015-05,1525621.135574799,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2015-06,1526651.1299924897,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2015-07,1520618.5501197965,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2015-08,1525491.9209867187,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2015-09,1558135.6725549442,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2015-10,1480601.7934590888,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2015-11,1453308.9905161625,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2015-12,1560392.4613360767,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2016-01,1533769.8259066925,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2016-02,1512174.5920100568,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2016-03,1510456.9837596272,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2016-04,1489093.7030437866,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2016-05,1396845.728954973,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2016-06,1467641.2395695285,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2016-07,1398043.3392275532,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2016-08,1428344.5410882286,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2016-09,1508113.8353652067,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2016-10,1472346.7069865745,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2016-11,1485921.1374672023,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2016-12,1497020.0263185007,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2017-01,1381390.8840593179,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2017-02,1538185.208275083,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2017-03,1482259.6545582952,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2017-04,1470109.59559331,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2017-05,1506943.111577408,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2017-06,1475739.973517679,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2017-07,1466311.9367120827,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2017-08,1530972.6883049328,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2017-09,1574811.8396178037,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2017-10,1566697.5470362187,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2017-11,1532439.8158735773,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2014-09,1325309.8923329485,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2014-10,1387171.6009480995,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2014-11,1355276.1888116666,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2014-12,1428754.1348259563,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2015-01,1416625.551551157,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2015-02,1373321.973264854,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2015-03,1402883.761309737,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2015-04,1390517.3967303266,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2015-05,1525621.1355747974,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2015-06,1526651.1299924857,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2015-07,1520618.5501198017,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2015-08,1525491.9209867148,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2015-09,1558135.6725549493,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2015-10,1480601.793459084,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2015-11,1453308.9905161648,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2015-12,1560392.4613360786,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2016-01,1533769.8259066888,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2016-02,1512174.5920100564,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2016-03,1510456.9837596249,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2016-04,1489093.7030437842,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2016-05,1396845.7289549746,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2016-06,1467641.2395695276,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2016-07,1398043.3392275553,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2016-08,1428344.541088225,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2016-09,1508113.835365205,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2016-10,1472346.7069865752,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2016-11,1485921.1374672032,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2016-12,1497020.0263184996,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2017-01,1381390.8840593188,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2017-02,1538185.2082750837,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2017-03,1482259.6545582977,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2017-04,1470109.5955933107,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2017-05,1506943.1115774058,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2017-06,1475739.97351768,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2017-07,1466311.9367120834,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2017-08,1530972.6883049323,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2017-09,1574811.8396178058,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2017-10,1566697.5470362185,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2017-11,1532439.815873578,ARS a precios constantes,False
 4,Alquiler real,3 ambientes,2017-12,1515902.8831564889,ARS a precios constantes,False
 4,Alquiler real,3 ambientes,2018-01,1567297.422200336,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2018-02,1569004.7677031003,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2018-03,1542241.6118734418,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2018-04,1514454.0789761872,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2018-02,1569004.7677031013,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2018-03,1542241.6118734442,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2018-04,1514454.0789761895,ARS a precios constantes,False
 4,Alquiler real,3 ambientes,2018-05,1486041.3128374852,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2018-06,1434497.8798741333,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2018-07,1461882.710919139,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2018-08,1423567.504886597,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2018-09,1356744.8385159029,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2018-10,1305497.1778665886,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2018-11,1302389.1459611815,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2018-12,1329427.8537853449,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2018-06,1434497.8798741314,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2018-07,1461882.7109191369,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2018-08,1423567.504886598,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2018-09,1356744.8385159047,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2018-10,1305497.1778665883,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2018-11,1302389.1459611808,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2018-12,1329427.8537853437,ARS a precios constantes,False
 4,Alquiler real,3 ambientes,2019-01,1324062.7898155458,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2019-02,1261982.6362938823,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2019-03,1249788.9530932803,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2019-04,1211072.8148505243,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2019-05,1232232.6401409889,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2019-06,1231461.81250668,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2019-07,1214080.5212321158,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2019-08,1205771.7161560648,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2019-09,1198070.0673226924,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2019-10,1158705.216705094,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2019-11,1150836.175684672,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2019-12,1101560.6490322289,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2019-02,1261982.6362938816,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2019-03,1249788.9530932806,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2019-04,1211072.8148505236,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2019-05,1232232.6401409877,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2019-06,1231461.8125066801,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2019-07,1214080.5212321146,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2019-08,1205771.716156065,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2019-09,1198070.067322693,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2019-10,1158705.2167050946,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2019-11,1150836.1756846712,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2019-12,1101560.649032228,ARS a precios constantes,False
 4,Alquiler real,3 ambientes,2020-01,1147425.4494811795,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2020-02,1157472.2953295417,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2020-03,1135269.8733516394,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2020-04,1087931.091288089,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2020-05,1178945.0015828419,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2020-06,1245109.0249112418,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2020-07,1294446.508739354,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2020-08,1375669.8432369458,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2020-09,1452159.4420894415,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2020-10,1418771.4338800586,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2020-11,1446673.6235702827,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2020-02,1157472.2953295412,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2020-03,1135269.8733516396,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2020-04,1087931.0912880888,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2020-05,1178945.0015828423,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2020-06,1245109.0249112425,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2020-07,1294446.5087393548,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2020-08,1375669.8432369456,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2020-09,1452159.4420894424,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2020-10,1418771.4338800595,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2020-11,1446673.623570283,ARS a precios constantes,False
 4,Alquiler real,3 ambientes,2020-12,1398936.4892744403,ARS a precios constantes,False
 4,Alquiler real,3 ambientes,2021-01,1400800.2223744688,ARS a precios constantes,False
 4,Alquiler real,3 ambientes,2021-02,1448230.2729936317,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2021-03,1431739.7317941014,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2021-04,1392923.550957182,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2021-03,1431739.7317941012,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2021-04,1392923.5509571817,ARS a precios constantes,False
 4,Alquiler real,3 ambientes,2021-05,1442146.6498904466,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2021-06,1433459.9398554328,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2021-07,1448456.077312103,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2021-08,1462282.8983560975,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2021-09,1479749.7289087926,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2021-10,1450977.3385590524,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2021-11,1475462.0222711149,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2021-12,1495042.8142301256,ARS a precios constantes,False
-4,Alquiler real,3 ambientes,2022-01,1507882.9262874576,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2021-06,1433459.9398554333,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2021-07,1448456.0773121095,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2021-08,1462282.8983561017,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2021-09,1479749.7289087933,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2021-10,1450977.3385590587,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2021-11,1475462.0222711097,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2021-12,1495042.8142301308,ARS a precios constantes,False
+4,Alquiler real,3 ambientes,2022-01,1507882.9262874555,ARS a precios constantes,False
 4,Alquiler real,3 ambientes,2022-02,1519261.6514721448,ARS a precios constantes,False
 4,Alquiler real,3 ambientes,2022-03,1483745.2930075985,ARS a precios constantes,False
 4,Alquiler real,3 ambientes,2022-04,1491987.6570261023,ARS a precios constantes,False
@@ -3127,36 +3127,28 @@
 7,Por tipología · usados,Bono EE.UU. 10 años,2025-12,4.096666666666667,% anual,False
 7,Por tipología · usados,Bono EE.UU. 10 años,2026-03,4.196666666666666,% anual,False
 7,Por tipología · usados,Bono EE.UU. 10 años,2026-06,4.423333333333334,% anual,False
-7,Por tipología · usados,"Tasa UVA supuesta (4,5%)",2019-03,4.5,% anual,False
-7,Por tipología · usados,"Tasa UVA supuesta (4,5%)",2019-06,4.5,% anual,False
-7,Por tipología · usados,"Tasa UVA supuesta (4,5%)",2019-09,4.5,% anual,False
-7,Por tipología · usados,"Tasa UVA supuesta (4,5%)",2019-12,4.5,% anual,False
-7,Por tipología · usados,"Tasa UVA supuesta (4,5%)",2020-03,4.5,% anual,False
-7,Por tipología · usados,"Tasa UVA supuesta (4,5%)",2020-06,4.5,% anual,False
-7,Por tipología · usados,"Tasa UVA supuesta (4,5%)",2020-09,4.5,% anual,False
-7,Por tipología · usados,"Tasa UVA supuesta (4,5%)",2020-12,4.5,% anual,False
-7,Por tipología · usados,"Tasa UVA supuesta (4,5%)",2021-03,4.5,% anual,False
-7,Por tipología · usados,"Tasa UVA supuesta (4,5%)",2021-06,4.5,% anual,False
-7,Por tipología · usados,"Tasa UVA supuesta (4,5%)",2021-09,4.5,% anual,False
-7,Por tipología · usados,"Tasa UVA supuesta (4,5%)",2021-12,4.5,% anual,False
-7,Por tipología · usados,"Tasa UVA supuesta (4,5%)",2022-03,4.5,% anual,False
-7,Por tipología · usados,"Tasa UVA supuesta (4,5%)",2022-06,4.5,% anual,False
-7,Por tipología · usados,"Tasa UVA supuesta (4,5%)",2022-09,4.5,% anual,False
-7,Por tipología · usados,"Tasa UVA supuesta (4,5%)",2022-12,4.5,% anual,False
-7,Por tipología · usados,"Tasa UVA supuesta (4,5%)",2023-03,4.5,% anual,False
-7,Por tipología · usados,"Tasa UVA supuesta (4,5%)",2023-06,4.5,% anual,False
-7,Por tipología · usados,"Tasa UVA supuesta (4,5%)",2023-09,4.5,% anual,False
-7,Por tipología · usados,"Tasa UVA supuesta (4,5%)",2023-12,4.5,% anual,False
-7,Por tipología · usados,"Tasa UVA supuesta (4,5%)",2024-03,4.5,% anual,False
-7,Por tipología · usados,"Tasa UVA supuesta (4,5%)",2024-06,4.5,% anual,False
-7,Por tipología · usados,"Tasa UVA supuesta (4,5%)",2024-09,4.5,% anual,False
-7,Por tipología · usados,"Tasa UVA supuesta (4,5%)",2024-12,4.5,% anual,False
-7,Por tipología · usados,"Tasa UVA supuesta (4,5%)",2025-03,4.5,% anual,False
-7,Por tipología · usados,"Tasa UVA supuesta (4,5%)",2025-06,4.5,% anual,False
-7,Por tipología · usados,"Tasa UVA supuesta (4,5%)",2025-09,4.5,% anual,False
-7,Por tipología · usados,"Tasa UVA supuesta (4,5%)",2025-12,4.5,% anual,False
-7,Por tipología · usados,"Tasa UVA supuesta (4,5%)",2026-03,4.5,% anual,False
-7,Por tipología · usados,"Tasa UVA supuesta (4,5%)",2026-06,4.5,% anual,False
+7,Por tipología · usados,Tasa crédito UVA (BCRA),2019-03,5.8999999999999995,% anual,False
+7,Por tipología · usados,Tasa crédito UVA (BCRA),2019-06,6.1466666666666665,% anual,False
+7,Por tipología · usados,Tasa crédito UVA (BCRA),2019-09,6.84,% anual,False
+7,Por tipología · usados,Tasa crédito UVA (BCRA),2019-12,7.133333333333333,% anual,False
+7,Por tipología · usados,Tasa crédito UVA (BCRA),2020-03,7.163333333333333,% anual,False
+7,Por tipología · usados,Tasa crédito UVA (BCRA),2020-06,8.530000000000001,% anual,False
+7,Por tipología · usados,Tasa crédito UVA (BCRA),2020-09,7.633333333333334,% anual,False
+7,Por tipología · usados,Tasa crédito UVA (BCRA),2020-12,7.733333333333333,% anual,False
+7,Por tipología · usados,Tasa crédito UVA (BCRA),2021-03,7.246666666666667,% anual,False
+7,Por tipología · usados,Tasa crédito UVA (BCRA),2021-06,5.516666666666667,% anual,False
+7,Por tipología · usados,Tasa crédito UVA (BCRA),2021-09,7.423333333333334,% anual,False
+7,Por tipología · usados,Tasa crédito UVA (BCRA),2021-12,8.143333333333334,% anual,False
+7,Por tipología · usados,Tasa crédito UVA (BCRA),2022-03,7.056666666666667,% anual,False
+7,Por tipología · usados,Tasa crédito UVA (BCRA),2022-06,5.6066666666666665,% anual,False
+7,Por tipología · usados,Tasa crédito UVA (BCRA),2024-09,4.386666666666667,% anual,False
+7,Por tipología · usados,Tasa crédito UVA (BCRA),2024-12,5.076666666666666,% anual,False
+7,Por tipología · usados,Tasa crédito UVA (BCRA),2025-03,5.4,% anual,False
+7,Por tipología · usados,Tasa crédito UVA (BCRA),2025-06,5.93,% anual,False
+7,Por tipología · usados,Tasa crédito UVA (BCRA),2025-09,6.276666666666666,% anual,False
+7,Por tipología · usados,Tasa crédito UVA (BCRA),2025-12,5.9366666666666665,% anual,False
+7,Por tipología · usados,Tasa crédito UVA (BCRA),2026-03,5.963333333333333,% anual,False
+7,Por tipología · usados,Tasa crédito UVA (BCRA),2026-06,6.866666666666666,% anual,False
 7,Por tipología · a estrenar,1 ambiente,2019-03,3.402320775788468,% anual,False
 7,Por tipología · a estrenar,1 ambiente,2019-06,3.269281856306003,% anual,False
 7,Por tipología · a estrenar,1 ambiente,2019-09,2.971632188620629,% anual,False
@@ -3277,36 +3269,28 @@
 7,Por tipología · a estrenar,Bono EE.UU. 10 años,2025-12,4.096666666666667,% anual,False
 7,Por tipología · a estrenar,Bono EE.UU. 10 años,2026-03,4.196666666666666,% anual,False
 7,Por tipología · a estrenar,Bono EE.UU. 10 años,2026-06,4.423333333333334,% anual,False
-7,Por tipología · a estrenar,"Tasa UVA supuesta (4,5%)",2019-03,4.5,% anual,False
-7,Por tipología · a estrenar,"Tasa UVA supuesta (4,5%)",2019-06,4.5,% anual,False
-7,Por tipología · a estrenar,"Tasa UVA supuesta (4,5%)",2019-09,4.5,% anual,False
-7,Por tipología · a estrenar,"Tasa UVA supuesta (4,5%)",2019-12,4.5,% anual,False
-7,Por tipología · a estrenar,"Tasa UVA supuesta (4,5%)",2020-03,4.5,% anual,False
-7,Por tipología · a estrenar,"Tasa UVA supuesta (4,5%)",2020-06,4.5,% anual,False
-7,Por tipología · a estrenar,"Tasa UVA supuesta (4,5%)",2020-09,4.5,% anual,False
-7,Por tipología · a estrenar,"Tasa UVA supuesta (4,5%)",2020-12,4.5,% anual,False
-7,Por tipología · a estrenar,"Tasa UVA supuesta (4,5%)",2021-03,4.5,% anual,False
-7,Por tipología · a estrenar,"Tasa UVA supuesta (4,5%)",2021-06,4.5,% anual,False
-7,Por tipología · a estrenar,"Tasa UVA supuesta (4,5%)",2021-09,4.5,% anual,False
-7,Por tipología · a estrenar,"Tasa UVA supuesta (4,5%)",2021-12,4.5,% anual,False
-7,Por tipología · a estrenar,"Tasa UVA supuesta (4,5%)",2022-03,4.5,% anual,False
-7,Por tipología · a estrenar,"Tasa UVA supuesta (4,5%)",2022-06,4.5,% anual,False
-7,Por tipología · a estrenar,"Tasa UVA supuesta (4,5%)",2022-09,4.5,% anual,False
-7,Por tipología · a estrenar,"Tasa UVA supuesta (4,5%)",2022-12,4.5,% anual,False
-7,Por tipología · a estrenar,"Tasa UVA supuesta (4,5%)",2023-03,4.5,% anual,False
-7,Por tipología · a estrenar,"Tasa UVA supuesta (4,5%)",2023-06,4.5,% anual,False
-7,Por tipología · a estrenar,"Tasa UVA supuesta (4,5%)",2023-09,4.5,% anual,False
-7,Por tipología · a estrenar,"Tasa UVA supuesta (4,5%)",2023-12,4.5,% anual,False
-7,Por tipología · a estrenar,"Tasa UVA supuesta (4,5%)",2024-03,4.5,% anual,False
-7,Por tipología · a estrenar,"Tasa UVA supuesta (4,5%)",2024-06,4.5,% anual,False
-7,Por tipología · a estrenar,"Tasa UVA supuesta (4,5%)",2024-09,4.5,% anual,False
-7,Por tipología · a estrenar,"Tasa UVA supuesta (4,5%)",2024-12,4.5,% anual,False
-7,Por tipología · a estrenar,"Tasa UVA supuesta (4,5%)",2025-03,4.5,% anual,False
-7,Por tipología · a estrenar,"Tasa UVA supuesta (4,5%)",2025-06,4.5,% anual,False
-7,Por tipología · a estrenar,"Tasa UVA supuesta (4,5%)",2025-09,4.5,% anual,False
-7,Por tipología · a estrenar,"Tasa UVA supuesta (4,5%)",2025-12,4.5,% anual,False
-7,Por tipología · a estrenar,"Tasa UVA supuesta (4,5%)",2026-03,4.5,% anual,False
-7,Por tipología · a estrenar,"Tasa UVA supuesta (4,5%)",2026-06,4.5,% anual,False
+7,Por tipología · a estrenar,Tasa crédito UVA (BCRA),2019-03,5.8999999999999995,% anual,False
+7,Por tipología · a estrenar,Tasa crédito UVA (BCRA),2019-06,6.1466666666666665,% anual,False
+7,Por tipología · a estrenar,Tasa crédito UVA (BCRA),2019-09,6.84,% anual,False
+7,Por tipología · a estrenar,Tasa crédito UVA (BCRA),2019-12,7.133333333333333,% anual,False
+7,Por tipología · a estrenar,Tasa crédito UVA (BCRA),2020-03,7.163333333333333,% anual,False
+7,Por tipología · a estrenar,Tasa crédito UVA (BCRA),2020-06,8.530000000000001,% anual,False
+7,Por tipología · a estrenar,Tasa crédito UVA (BCRA),2020-09,7.633333333333334,% anual,False
+7,Por tipología · a estrenar,Tasa crédito UVA (BCRA),2020-12,7.733333333333333,% anual,False
+7,Por tipología · a estrenar,Tasa crédito UVA (BCRA),2021-03,7.246666666666667,% anual,False
+7,Por tipología · a estrenar,Tasa crédito UVA (BCRA),2021-06,5.516666666666667,% anual,False
+7,Por tipología · a estrenar,Tasa crédito UVA (BCRA),2021-09,7.423333333333334,% anual,False
+7,Por tipología · a estrenar,Tasa crédito UVA (BCRA),2021-12,8.143333333333334,% anual,False
+7,Por tipología · a estrenar,Tasa crédito UVA (BCRA),2022-03,7.056666666666667,% anual,False
+7,Por tipología · a estrenar,Tasa crédito UVA (BCRA),2022-06,5.6066666666666665,% anual,False
+7,Por tipología · a estrenar,Tasa crédito UVA (BCRA),2024-09,4.386666666666667,% anual,False
+7,Por tipología · a estrenar,Tasa crédito UVA (BCRA),2024-12,5.076666666666666,% anual,False
+7,Por tipología · a estrenar,Tasa crédito UVA (BCRA),2025-03,5.4,% anual,False
+7,Por tipología · a estrenar,Tasa crédito UVA (BCRA),2025-06,5.93,% anual,False
+7,Por tipología · a estrenar,Tasa crédito UVA (BCRA),2025-09,6.276666666666666,% anual,False
+7,Por tipología · a estrenar,Tasa crédito UVA (BCRA),2025-12,5.9366666666666665,% anual,False
+7,Por tipología · a estrenar,Tasa crédito UVA (BCRA),2026-03,5.963333333333333,% anual,False
+7,Por tipología · a estrenar,Tasa crédito UVA (BCRA),2026-06,6.866666666666666,% anual,False
 8,Costo por m² · USD MEP,Total Ciudad,2018-11,747.3694145699312,USD MEP / m²,False
 8,Costo por m² · USD MEP,Total Ciudad,2018-12,725.1714038974205,USD MEP / m²,True
 8,Costo por m² · USD MEP,Total Ciudad,2019-01,745.0232735862164,USD MEP / m²,False
@@ -3401,8 +3385,8 @@
 8,Costo por m² · USD MEP,Total Ciudad,2026-06,1051.4218869903152,USD MEP / m²,False
 8,Costo por m² · USD MEP,Total Ciudad,2026-07,1039.9908942003676,USD MEP / m²,False
 8,Costo por m² · USD MEP,Total Ciudad,2026-08,1069.4557882462686,USD MEP / m²,False
-8,Costo por m² · USD MEP,Total Ciudad,2026-09,1082.077803768681,USD MEP / m²,True
-8,Costo por m² · USD MEP,Total Ciudad,2026-10,1089.4806608323438,USD MEP / m²,True
+8,Costo por m² · USD MEP,Total Ciudad,2026-09,1081.7966350526178,USD MEP / m²,True
+8,Costo por m² · USD MEP,Total Ciudad,2026-10,1088.6412435403167,USD MEP / m²,True
 8,Por tipo de vivienda · USD MEP,Total Ciudad,2018-11,747.3694145699312,USD MEP / m²,False
 8,Por tipo de vivienda · USD MEP,Total Ciudad,2018-12,725.1714038974205,USD MEP / m²,True
 8,Por tipo de vivienda · USD MEP,Total Ciudad,2019-01,745.0232735862164,USD MEP / m²,False
@@ -3497,8 +3481,8 @@
 8,Por tipo de vivienda · USD MEP,Total Ciudad,2026-06,1051.4218869903152,USD MEP / m²,False
 8,Por tipo de vivienda · USD MEP,Total Ciudad,2026-07,1039.9908942003676,USD MEP / m²,False
 8,Por tipo de vivienda · USD MEP,Total Ciudad,2026-08,1069.4557882462686,USD MEP / m²,False
-8,Por tipo de vivienda · USD MEP,Total Ciudad,2026-09,1082.077803768681,USD MEP / m²,True
-8,Por tipo de vivienda · USD MEP,Total Ciudad,2026-10,1089.4806608323438,USD MEP / m²,True
+8,Por tipo de vivienda · USD MEP,Total Ciudad,2026-09,1081.7966350526178,USD MEP / m²,True
+8,Por tipo de vivienda · USD MEP,Total Ciudad,2026-10,1088.6412435403167,USD MEP / m²,True
 8,Por tipo de vivienda · USD MEP,Tipo I · sencilla,2018-11,726.7445170264027,USD MEP / m²,False
 8,Por tipo de vivienda · USD MEP,Tipo I · sencilla,2018-12,705.2287763301167,USD MEP / m²,True
 8,Por tipo de vivienda · USD MEP,Tipo I · sencilla,2019-01,725.4781737761105,USD MEP / m²,False
@@ -3593,8 +3577,8 @@
 8,Por tipo de vivienda · USD MEP,Tipo I · sencilla,2026-06,1025.3861470606378,USD MEP / m²,False
 8,Por tipo de vivienda · USD MEP,Tipo I · sencilla,2026-07,1014.5958911184925,USD MEP / m²,False
 8,Por tipo de vivienda · USD MEP,Tipo I · sencilla,2026-08,1043.9486697761195,USD MEP / m²,False
-8,Por tipo de vivienda · USD MEP,Tipo I · sencilla,2026-09,1056.4312930474334,USD MEP / m²,True
-8,Por tipo de vivienda · USD MEP,Tipo I · sencilla,2026-10,1064.1239491622323,USD MEP / m²,True
+8,Por tipo de vivienda · USD MEP,Tipo I · sencilla,2026-09,1056.1567883591008,USD MEP / m²,True
+8,Por tipo de vivienda · USD MEP,Tipo I · sencilla,2026-10,1063.3040685751785,USD MEP / m²,True
 8,Por tipo de vivienda · USD MEP,Tipo II · sencilla con local,2018-11,700.0943593055314,USD MEP / m²,False
 8,Por tipo de vivienda · USD MEP,Tipo II · sencilla con local,2018-12,680.2127060413773,USD MEP / m²,True
 8,Por tipo de vivienda · USD MEP,Tipo II · sencilla con local,2019-01,699.2275369366865,USD MEP / m²,False
@@ -3689,8 +3673,8 @@
 8,Por tipo de vivienda · USD MEP,Tipo II · sencilla con local,2026-06,979.7455042872123,USD MEP / m²,False
 8,Por tipo de vivienda · USD MEP,Tipo II · sencilla con local,2026-07,970.0668998048146,USD MEP / m²,False
 8,Por tipo de vivienda · USD MEP,Tipo II · sencilla con local,2026-08,997.2287042910449,USD MEP / m²,False
-8,Por tipo de vivienda · USD MEP,Tipo II · sencilla con local,2026-09,1009.3314879792072,USD MEP / m²,True
-8,Por tipo de vivienda · USD MEP,Tipo II · sencilla con local,2026-10,1016.9602732456719,USD MEP / m²,True
+8,Por tipo de vivienda · USD MEP,Tipo II · sencilla con local,2026-09,1009.0692217747173,USD MEP / m²,True
+8,Por tipo de vivienda · USD MEP,Tipo II · sencilla con local,2026-10,1016.1767310779616,USD MEP / m²,True
 8,Por tipo de vivienda · USD MEP,Tipo III · confortable,2018-11,859.7606120066565,USD MEP / m²,False
 8,Por tipo de vivienda · USD MEP,Tipo III · confortable,2018-12,833.5756016971426,USD MEP / m²,True
 8,Por tipo de vivienda · USD MEP,Tipo III · confortable,2019-01,854.7142906766709,USD MEP / m²,False
@@ -3785,8 +3769,8 @@
 8,Por tipo de vivienda · USD MEP,Tipo III · confortable,2026-06,1228.2402134353217,USD MEP / m²,False
 8,Por tipo de vivienda · USD MEP,Tipo III · confortable,2026-07,1210.9231562967275,USD MEP / m²,False
 8,Por tipo de vivienda · USD MEP,Tipo III · confortable,2026-08,1243.993030783582,USD MEP / m²,False
-8,Por tipo de vivienda · USD MEP,Tipo III · confortable,2026-09,1257.4551526965563,USD MEP / m²,True
-8,Por tipo de vivienda · USD MEP,Tipo III · confortable,2026-10,1264.6280024040927,USD MEP / m²,True
+8,Por tipo de vivienda · USD MEP,Tipo III · confortable,2026-09,1257.1284136676627,USD MEP / m²,True
+8,Por tipo de vivienda · USD MEP,Tipo III · confortable,2026-10,1263.6536385155325,USD MEP / m²,True
 8,Por tipo de vivienda · USD MEP,Tipo IV · suntuosa,2018-11,790.7483917438713,USD MEP / m²,False
 8,Por tipo de vivienda · USD MEP,Tipo IV · suntuosa,2018-12,766.113768632899,USD MEP / m²,True
 8,Por tipo de vivienda · USD MEP,Tipo IV · suntuosa,2019-01,785.5411861423742,USD MEP / m²,False
@@ -3881,8 +3865,8 @@
 8,Por tipo de vivienda · USD MEP,Tipo IV · suntuosa,2026-06,1101.395298871137,USD MEP / m²,False
 8,Por tipo de vivienda · USD MEP,Tipo IV · suntuosa,2026-07,1089.791693490395,USD MEP / m²,False
 8,Por tipo de vivienda · USD MEP,Tipo IV · suntuosa,2026-08,1120.683531716418,USD MEP / m²,False
-8,Por tipo de vivienda · USD MEP,Tipo IV · suntuosa,2026-09,1133.8583560753736,USD MEP / m²,True
-8,Por tipo de vivienda · USD MEP,Tipo IV · suntuosa,2026-10,1140.4276517583592,USD MEP / m²,True
+8,Por tipo de vivienda · USD MEP,Tipo IV · suntuosa,2026-09,1133.5637326231,USD MEP / m²,True
+8,Por tipo de vivienda · USD MEP,Tipo IV · suntuosa,2026-10,1139.5489810984684,USD MEP / m²,True
 8,Variación mensual · USD MEP,Total Ciudad,2018-12,-2.9701524092050735,%,True
 8,Variación mensual · USD MEP,Total Ciudad,2019-01,2.7375417152555093,%,True
 8,Variación mensual · USD MEP,Total Ciudad,2019-02,-1.262711262551497,%,False
@@ -3976,8 +3960,8 @@
 8,Variación mensual · USD MEP,Total Ciudad,2026-06,0.8171569485892594,%,False
 8,Variación mensual · USD MEP,Total Ciudad,2026-07,-1.087193726075908,%,False
 8,Variación mensual · USD MEP,Total Ciudad,2026-08,2.83318769522074,%,False
-8,Variación mensual · USD MEP,Total Ciudad,2026-09,1.180227893582253,%,True
-8,Variación mensual · USD MEP,Total Ciudad,2026-10,0.6841335288349848,%,True
+8,Variación mensual · USD MEP,Total Ciudad,2026-09,1.153937071731237,%,True
+8,Variación mensual · USD MEP,Total Ciudad,2026-10,0.6327075039723962,%,True
 8,Costo por m² · pesos,Total Ciudad,2015-01,8954.7,ARS / m²,False
 8,Costo por m² · pesos,Total Ciudad,2015-02,9052.68,ARS / m²,False
 8,Costo por m² · pesos,Total Ciudad,2015-03,9124.31,ARS / m²,False
@@ -4260,8 +4244,8 @@
 8,Costo por m² · USD blue,Total Ciudad,2026-06,1051.9734738466286,USD blue / m²,False
 8,Costo por m² · USD blue,Total Ciudad,2026-07,1032.1445737751346,USD blue / m²,False
 8,Costo por m² · USD blue,Total Ciudad,2026-08,1057.6167942804427,USD blue / m²,False
-8,Costo por m² · USD blue,Total Ciudad,2026-09,1073.454154116613,USD blue / m²,True
-8,Costo por m² · USD blue,Total Ciudad,2026-10,1084.9795947445255,USD blue / m²,True
+8,Costo por m² · USD blue,Total Ciudad,2026-09,1072.9825825157418,USD blue / m²,True
+8,Costo por m² · USD blue,Total Ciudad,2026-10,1084.821226682236,USD blue / m²,True
 9,Compraventas por mes,Compraventas,2002-01,1678.0,Escrituras,False
 9,Compraventas por mes,Compraventas,2002-02,1557.0,Escrituras,False
 9,Compraventas por mes,Compraventas,2002-03,3434.0,Escrituras,False
@@ -4940,8 +4924,8 @@
 9,Monto promedio · USD MEP,Monto promedio,2026-06,119912.75529744483,USD por escritura,False
 9,Monto promedio · USD MEP,Monto promedio,2026-07,115891.89971813642,USD por escritura,False
 9,Monto promedio · USD MEP,Monto promedio,2026-08,118466.15908894832,USD por escritura,False
-9,Monto promedio · USD MEP,Monto promedio,2026-09,119754.89461930914,USD por escritura,False
-9,Monto promedio · USD MEP,Monto promedio,2026-10,114305.20898835247,USD por escritura,False
+9,Monto promedio · USD MEP,Monto promedio,2026-09,119723.77732825566,USD por escritura,False
+9,Monto promedio · USD MEP,Monto promedio,2026-10,114217.13971604405,USD por escritura,False
 9,Monto promedio · USD blue,Monto promedio,2011-01,114340.55658749677,USD por escritura,False
 9,Monto promedio · USD blue,Monto promedio,2011-02,108707.51039114737,USD por escritura,False
 9,Monto promedio · USD blue,Monto promedio,2011-03,96754.72319560777,USD por escritura,False
@@ -5129,8 +5113,8 @@
 9,Monto promedio · USD blue,Monto promedio,2026-06,119975.66277592213,USD por escritura,False
 9,Monto promedio · USD blue,Monto promedio,2026-07,115017.5411204329,USD por escritura,False
 9,Monto promedio · USD blue,Monto promedio,2026-08,117154.7255934987,USD por escritura,False
-9,Monto promedio · USD blue,Monto promedio,2026-09,118800.50460066127,USD por escritura,False
-9,Monto promedio · USD blue,Monto promedio,2026-10,113832.96994975826,USD por escritura,False
+9,Monto promedio · USD blue,Monto promedio,2026-09,118748.31518584183,USD por escritura,False
+9,Monto promedio · USD blue,Monto promedio,2026-10,113816.35442356505,USD por escritura,False
 10,Cuota frente a alquiler y salario · 2016-04 = 100,Cuota UVA / alquiler 2 ambientes,2016-04,100.0,Índice relativo,False
 10,Cuota frente a alquiler y salario · 2016-04 = 100,Cuota UVA / alquiler 2 ambientes,2016-05,95.45578373445592,Índice relativo,False
 10,Cuota frente a alquiler y salario · 2016-04 = 100,Cuota UVA / alquiler 2 ambientes,2016-06,97.92697428642143,Índice relativo,False
@@ -5765,126 +5749,94 @@
 10,"Cuota, alquiler y salario · base 2016-04 = 100",Salario RIPTE,2026-07,10999.922108563027,Índice,False
 10,"Cuota, alquiler y salario · base 2016-04 = 100",Salario RIPTE,2026-08,11206.182194741028,Índice,False
 10,"Cuota, alquiler y salario · base 2016-04 = 100",Salario RIPTE,2026-09,11430.732806934937,Índice,False
-10,Cuota inicial como % del alquiler,2 ambientes usado,2019-03,165.18262392130507,%,False
-10,Cuota inicial como % del alquiler,2 ambientes usado,2019-06,172.44192850256943,%,False
-10,Cuota inicial como % del alquiler,2 ambientes usado,2019-09,187.4858713628332,%,False
-10,Cuota inicial como % del alquiler,2 ambientes usado,2019-12,235.0353229639751,%,False
-10,Cuota inicial como % del alquiler,2 ambientes usado,2020-03,250.68390274554622,%,False
-10,Cuota inicial como % del alquiler,2 ambientes usado,2020-06,302.0005715876471,%,False
-10,Cuota inicial como % del alquiler,2 ambientes usado,2020-09,276.2633692898446,%,False
-10,Cuota inicial como % del alquiler,2 ambientes usado,2020-12,292.82386559990744,%,False
-10,Cuota inicial como % del alquiler,2 ambientes usado,2021-03,259.30152269095106,%,False
-10,Cuota inicial como % del alquiler,2 ambientes usado,2021-06,236.928382691825,%,False
-10,Cuota inicial como % del alquiler,2 ambientes usado,2021-09,226.42701732760457,%,False
-10,Cuota inicial como % del alquiler,2 ambientes usado,2021-12,223.8643708658257,%,False
-10,Cuota inicial como % del alquiler,2 ambientes usado,2022-03,201.75861693902547,%,False
-10,Cuota inicial como % del alquiler,2 ambientes usado,2022-06,169.4069935833305,%,False
-10,Cuota inicial como % del alquiler,2 ambientes usado,2022-09,187.41767113872103,%,False
-10,Cuota inicial como % del alquiler,2 ambientes usado,2022-12,168.8024360267804,%,False
-10,Cuota inicial como % del alquiler,2 ambientes usado,2023-03,158.57306564943826,%,False
-10,Cuota inicial como % del alquiler,2 ambientes usado,2023-06,138.03674445940558,%,False
-10,Cuota inicial como % del alquiler,2 ambientes usado,2023-09,118.75959954563454,%,False
-10,Cuota inicial como % del alquiler,2 ambientes usado,2023-12,121.35325900096117,%,False
-10,Cuota inicial como % del alquiler,2 ambientes usado,2024-03,128.65016342641076,%,False
-10,Cuota inicial como % del alquiler,2 ambientes usado,2024-06,126.05997610083388,%,False
-10,Cuota inicial como % del alquiler,2 ambientes usado,2024-09,130.87295084247623,%,False
-10,Cuota inicial como % del alquiler,2 ambientes usado,2024-12,103.49664264854184,%,False
-10,Cuota inicial como % del alquiler,2 ambientes usado,2025-03,104.2408310210242,%,True
-10,Cuota inicial como % del alquiler,2 ambientes usado,2025-06,95.74740473224308,%,True
-10,Cuota inicial como % del alquiler,2 ambientes usado,2025-09,102.2455517862909,%,True
-10,Cuota inicial como % del alquiler,2 ambientes usado,2025-12,105.5187242532136,%,True
-10,Cuota inicial como % del alquiler,2 ambientes usado,2026-03,95.24004750915581,%,True
-10,Cuota inicial como % del alquiler,2 ambientes usado,2026-06,89.696157380171,%,True
-10,Cuota inicial como % del alquiler,2 ambientes a estrenar,2019-03,185.63046874009387,%,False
-10,Cuota inicial como % del alquiler,2 ambientes a estrenar,2019-06,198.89612083905905,%,False
-10,Cuota inicial como % del alquiler,2 ambientes a estrenar,2019-09,221.01934225278902,%,False
-10,Cuota inicial como % del alquiler,2 ambientes a estrenar,2019-12,276.51242284221826,%,False
-10,Cuota inicial como % del alquiler,2 ambientes a estrenar,2020-03,292.50187016771395,%,False
-10,Cuota inicial como % del alquiler,2 ambientes a estrenar,2020-06,356.297727073687,%,False
-10,Cuota inicial como % del alquiler,2 ambientes a estrenar,2020-09,319.06927015913993,%,False
-10,Cuota inicial como % del alquiler,2 ambientes a estrenar,2020-12,339.22057700292726,%,False
-10,Cuota inicial como % del alquiler,2 ambientes a estrenar,2021-03,302.0255348947679,%,False
-10,Cuota inicial como % del alquiler,2 ambientes a estrenar,2021-06,278.26531294412865,%,False
-10,Cuota inicial como % del alquiler,2 ambientes a estrenar,2021-09,269.53258067734555,%,False
-10,Cuota inicial como % del alquiler,2 ambientes a estrenar,2021-12,268.3832606070041,%,False
-10,Cuota inicial como % del alquiler,2 ambientes a estrenar,2022-03,247.26667192311933,%,False
-10,Cuota inicial como % del alquiler,2 ambientes a estrenar,2022-06,210.83422583560198,%,False
-10,Cuota inicial como % del alquiler,2 ambientes a estrenar,2022-09,231.69888092247814,%,False
-10,Cuota inicial como % del alquiler,2 ambientes a estrenar,2022-12,207.51645702908425,%,False
-10,Cuota inicial como % del alquiler,2 ambientes a estrenar,2023-03,194.93484941912743,%,False
-10,Cuota inicial como % del alquiler,2 ambientes a estrenar,2023-06,170.8125953594747,%,False
-10,Cuota inicial como % del alquiler,2 ambientes a estrenar,2023-09,147.15929211112086,%,False
-10,Cuota inicial como % del alquiler,2 ambientes a estrenar,2023-12,151.71955353707875,%,False
-10,Cuota inicial como % del alquiler,2 ambientes a estrenar,2024-03,161.24952728825147,%,False
-10,Cuota inicial como % del alquiler,2 ambientes a estrenar,2024-06,158.89947921955323,%,False
-10,Cuota inicial como % del alquiler,2 ambientes a estrenar,2024-09,167.72007821348862,%,False
-10,Cuota inicial como % del alquiler,2 ambientes a estrenar,2024-12,135.02347346728655,%,False
-10,Cuota inicial como % del alquiler,2 ambientes a estrenar,2025-03,136.51209054380482,%,True
-10,Cuota inicial como % del alquiler,2 ambientes a estrenar,2025-06,128.53075742309008,%,True
-10,Cuota inicial como % del alquiler,2 ambientes a estrenar,2025-09,137.34353039109428,%,True
-10,Cuota inicial como % del alquiler,2 ambientes a estrenar,2025-12,145.02853600308558,%,True
-10,Cuota inicial como % del alquiler,2 ambientes a estrenar,2026-03,130.72096545023686,%,True
-10,Cuota inicial como % del alquiler,2 ambientes a estrenar,2026-06,123.08847503434198,%,True
-10,Cuota inicial como % del salario RIPTE,2 ambientes usado,2019-03,61.881991386428496,%,False
-10,Cuota inicial como % del salario RIPTE,2 ambientes usado,2019-06,62.390717245476495,%,False
-10,Cuota inicial como % del salario RIPTE,2 ambientes usado,2019-09,67.7751179304528,%,False
-10,Cuota inicial como % del salario RIPTE,2 ambientes usado,2019-12,82.13091252099635,%,False
-10,Cuota inicial como % del salario RIPTE,2 ambientes usado,2020-03,82.2839482229016,%,False
-10,Cuota inicial como % del salario RIPTE,2 ambientes usado,2020-06,102.72908218932733,%,False
-10,Cuota inicial como % del salario RIPTE,2 ambientes usado,2020-09,107.13548552003456,%,False
-10,Cuota inicial como % del salario RIPTE,2 ambientes usado,2020-12,116.14115455033854,%,False
-10,Cuota inicial como % del salario RIPTE,2 ambientes usado,2021-03,103.84039065381977,%,False
-10,Cuota inicial como % del salario RIPTE,2 ambientes usado,2021-06,94.98674950827964,%,False
-10,Cuota inicial como % del salario RIPTE,2 ambientes usado,2021-09,91.42452905091518,%,False
-10,Cuota inicial como % del salario RIPTE,2 ambientes usado,2021-12,89.74826902079297,%,False
-10,Cuota inicial como % del salario RIPTE,2 ambientes usado,2022-03,82.22098687956225,%,False
-10,Cuota inicial como % del salario RIPTE,2 ambientes usado,2022-06,71.02426428629626,%,False
-10,Cuota inicial como % del salario RIPTE,2 ambientes usado,2022-09,81.07995686733318,%,False
-10,Cuota inicial como % del salario RIPTE,2 ambientes usado,2022-12,72.43218086688852,%,False
-10,Cuota inicial como % del salario RIPTE,2 ambientes usado,2023-03,70.65567548594755,%,False
-10,Cuota inicial como % del salario RIPTE,2 ambientes usado,2023-06,67.93984657745486,%,False
-10,Cuota inicial como % del salario RIPTE,2 ambientes usado,2023-09,72.48228048752104,%,False
-10,Cuota inicial como % del salario RIPTE,2 ambientes usado,2023-12,85.36619622922832,%,False
-10,Cuota inicial como % del salario RIPTE,2 ambientes usado,2024-03,76.78259594960684,%,False
-10,Cuota inicial como % del salario RIPTE,2 ambientes usado,2024-06,58.10209621426726,%,False
-10,Cuota inicial como % del salario RIPTE,2 ambientes usado,2024-09,57.0937807640075,%,False
-10,Cuota inicial como % del salario RIPTE,2 ambientes usado,2024-12,43.63279016204031,%,False
-10,Cuota inicial como % del salario RIPTE,2 ambientes usado,2025-03,43.6392002074726,%,True
-10,Cuota inicial como % del salario RIPTE,2 ambientes usado,2025-06,39.444756597354974,%,True
-10,Cuota inicial como % del salario RIPTE,2 ambientes usado,2025-09,41.85512690385842,%,True
-10,Cuota inicial como % del salario RIPTE,2 ambientes usado,2025-12,43.40710234561575,%,True
-10,Cuota inicial como % del salario RIPTE,2 ambientes usado,2026-03,40.13002650674039,%,True
-10,Cuota inicial como % del salario RIPTE,2 ambientes usado,2026-06,37.00340809512372,%,True
-10,Cuota inicial como % del salario RIPTE,2 ambientes a estrenar,2019-03,69.5423210682608,%,False
-10,Cuota inicial como % del salario RIPTE,2 ambientes a estrenar,2019-06,71.96203234474358,%,False
-10,Cuota inicial como % del salario RIPTE,2 ambientes a estrenar,2019-09,79.89728440445784,%,False
-10,Cuota inicial como % del salario RIPTE,2 ambientes a estrenar,2019-12,96.62470017284964,%,False
-10,Cuota inicial como % del salario RIPTE,2 ambientes a estrenar,2020-03,96.01018843404643,%,False
-10,Cuota inicial como % del salario RIPTE,2 ambientes a estrenar,2020-06,121.19890467757136,%,False
-10,Cuota inicial como % del salario RIPTE,2 ambientes a estrenar,2020-09,123.73569923835397,%,False
-10,Cuota inicial como % del salario RIPTE,2 ambientes a estrenar,2020-12,134.5432326003842,%,False
-10,Cuota inicial como % del salario RIPTE,2 ambientes a estrenar,2021-03,120.9497314378711,%,False
-10,Cuota inicial como % del salario RIPTE,2 ambientes a estrenar,2021-06,111.5591018567274,%,False
-10,Cuota inicial como % del salario RIPTE,2 ambientes a estrenar,2021-09,108.82927992930786,%,False
-10,Cuota inicial como % del salario RIPTE,2 ambientes a estrenar,2021-12,107.5960992831308,%,False
-10,Cuota inicial como % del salario RIPTE,2 ambientes a estrenar,2022-03,100.76650056581231,%,False
-10,Cuota inicial como % del salario RIPTE,2 ambientes a estrenar,2022-06,88.39272487873211,%,False
-10,Cuota inicial como % del salario RIPTE,2 ambientes a estrenar,2022-09,100.23673412043921,%,False
-10,Cuota inicial como % del salario RIPTE,2 ambientes a estrenar,2022-12,89.04415067802631,%,False
-10,Cuota inicial como % del salario RIPTE,2 ambientes a estrenar,2023-03,86.857458453309,%,False
-10,Cuota inicial como % del salario RIPTE,2 ambientes a estrenar,2023-06,84.07168372210074,%,False
-10,Cuota inicial como % del salario RIPTE,2 ambientes a estrenar,2023-09,89.81540126400157,%,False
-10,Cuota inicial como % del salario RIPTE,2 ambientes a estrenar,2023-12,106.72742772367238,%,False
-10,Cuota inicial como % del salario RIPTE,2 ambientes a estrenar,2024-03,96.23895509406849,%,False
-10,Cuota inicial como % del salario RIPTE,2 ambientes a estrenar,2024-06,73.23809757528878,%,False
-10,Cuota inicial como % del salario RIPTE,2 ambientes a estrenar,2024-09,73.16846845433233,%,False
-10,Cuota inicial como % del salario RIPTE,2 ambientes a estrenar,2024-12,56.92407728388217,%,False
-10,Cuota inicial como % del salario RIPTE,2 ambientes a estrenar,2025-03,57.14918416930319,%,True
-10,Cuota inicial como % del salario RIPTE,2 ambientes a estrenar,2025-06,52.950411094747714,%,True
-10,Cuota inicial como % del salario RIPTE,2 ambientes a estrenar,2025-09,56.22279691891642,%,True
-10,Cuota inicial como % del salario RIPTE,2 ambientes a estrenar,2025-12,59.66020296278392,%,True
-10,Cuota inicial como % del salario RIPTE,2 ambientes a estrenar,2026-03,55.0801469098427,%,True
-10,Cuota inicial como % del salario RIPTE,2 ambientes a estrenar,2026-06,50.77913264664672,%,True
+10,Cuota inicial como % del alquiler,2 ambientes usado,2019-03,185.55458746900567,%,False
+10,Cuota inicial como % del alquiler,2 ambientes usado,2019-06,197.59169495448822,%,False
+10,Cuota inicial como % del alquiler,2 ambientes usado,2019-09,226.92261037479346,%,False
+10,Cuota inicial como % del alquiler,2 ambientes usado,2019-12,291.0118238548491,%,False
+10,Cuota inicial como % del alquiler,2 ambientes usado,2020-03,311.10483568552945,%,False
+10,Cuota inicial como % del alquiler,2 ambientes usado,2020-06,415.1696451882316,%,False
+10,Cuota inicial como % del alquiler,2 ambientes usado,2020-09,355.3526666099993,%,False
+10,Cuota inicial como % del alquiler,2 ambientes usado,2020-12,379.5029806040977,%,False
+10,Cuota inicial como % del alquiler,2 ambientes usado,2021-03,323.86553626192955,%,False
+10,Cuota inicial como % del alquiler,2 ambientes usado,2021-06,257.96774934383296,%,False
+10,Cuota inicial como % del alquiler,2 ambientes usado,2021-09,286.64861960565474,%,False
+10,Cuota inicial como % del alquiler,2 ambientes usado,2021-12,299.14044333306185,%,False
+10,Cuota inicial como % del alquiler,2 ambientes usado,2022-03,248.3369947094289,%,False
+10,Cuota inicial como % del alquiler,2 ambientes usado,2022-06,185.81520224888163,%,False
+10,Cuota inicial como % del alquiler,2 ambientes usado,2024-09,129.6108151324347,%,False
+10,Cuota inicial como % del alquiler,2 ambientes usado,2024-12,108.6578093816989,%,False
+10,Cuota inicial como % del alquiler,2 ambientes usado,2025-03,112.41372458845775,%,True
+10,Cuota inicial como % del alquiler,2 ambientes usado,2025-06,107.81693396082095,%,True
+10,Cuota inicial como % del alquiler,2 ambientes usado,2025-09,118.38020233331366,%,True
+10,Cuota inicial como % del alquiler,2 ambientes usado,2025-12,118.88395619918762,%,True
+10,Cuota inicial como % del alquiler,2 ambientes usado,2026-03,107.53447430511054,%,True
+10,Cuota inicial como % del alquiler,2 ambientes usado,2026-06,108.78898201827164,%,True
+10,Cuota inicial como % del alquiler,2 ambientes a estrenar,2019-03,208.52426381818512,%,False
+10,Cuota inicial como % del alquiler,2 ambientes a estrenar,2019-06,227.9040948899897,%,False
+10,Cuota inicial como % del alquiler,2 ambientes a estrenar,2019-09,267.50968338441544,%,False
+10,Cuota inicial como % del alquiler,2 ambientes a estrenar,2019-12,342.36719602427985,%,False
+10,Cuota inicial como % del alquiler,2 ambientes a estrenar,2020-03,363.00195289605,%,False
+10,Cuota inicial como % del alquiler,2 ambientes a estrenar,2020-06,489.8136455600227,%,False
+10,Cuota inicial como % del alquiler,2 ambientes a estrenar,2020-09,410.4131368404494,%,False
+10,Cuota inicial como % del alquiler,2 ambientes a estrenar,2020-12,439.6336336558949,%,False
+10,Cuota inicial como % del alquiler,2 ambientes a estrenar,2021-03,377.22748716779375,%,False
+10,Cuota inicial como % del alquiler,2 ambientes a estrenar,2021-06,302.9754210327078,%,False
+10,Cuota inicial como % del alquiler,2 ambientes a estrenar,2021-09,341.2187428063236,%,False
+10,Cuota inicial como % del alquiler,2 ambientes a estrenar,2021-12,358.6291433989319,%,False
+10,Cuota inicial como % del alquiler,2 ambientes a estrenar,2022-03,304.35112576008305,%,False
+10,Cuota inicial como % del alquiler,2 ambientes a estrenar,2022-06,231.2549410503421,%,False
+10,Cuota inicial como % del alquiler,2 ambientes a estrenar,2024-09,166.1025896595781,%,False
+10,Cuota inicial como % del alquiler,2 ambientes a estrenar,2024-12,141.75681902924032,%,False
+10,Cuota inicial como % del alquiler,2 ambientes a estrenar,2025-03,147.21517853489487,%,True
+10,Cuota inicial como % del alquiler,2 ambientes a estrenar,2025-06,144.73282303340557,%,True
+10,Cuota inicial como % del alquiler,2 ambientes a estrenar,2025-09,159.0167457930363,%,True
+10,Cuota inicial como % del alquiler,2 ambientes a estrenar,2025-12,163.3981669494837,%,True
+10,Cuota inicial como % del alquiler,2 ambientes a estrenar,2026-03,147.5955826145128,%,True
+10,Cuota inicial como % del alquiler,2 ambientes a estrenar,2026-06,149.28922585180626,%,True
+10,Cuota inicial como % del salario de bolsillo,2 ambientes usado,2019-03,83.75167932523598,%,False
+10,Cuota inicial como % del salario de bolsillo,2 ambientes usado,2019-06,86.1326286436877,%,False
+10,Cuota inicial como % del salario de bolsillo,2 ambientes usado,2019-09,98.83287177175718,%,False
+10,Cuota inicial como % del salario de bolsillo,2 ambientes usado,2019-12,122.5197365116627,%,False
+10,Cuota inicial como % del salario de bolsillo,2 ambientes usado,2020-03,123.03179043205628,%,False
+10,Cuota inicial como % del salario de bolsillo,2 ambientes usado,2020-06,170.15046629160943,%,False
+10,Cuota inicial como % del salario de bolsillo,2 ambientes usado,2020-09,166.03189486310754,%,False
+10,Cuota inicial como % del salario de bolsillo,2 ambientes usado,2020-12,181.34966944487604,%,False
+10,Cuota inicial como % del salario de bolsillo,2 ambientes usado,2021-03,156.26002498894135,%,False
+10,Cuota inicial como % del salario de bolsillo,2 ambientes usado,2021-06,124.6043656469857,%,False
+10,Cuota inicial como % del salario de bolsillo,2 ambientes usado,2021-09,139.44606017089146,%,False
+10,Cuota inicial como % del salario de bolsillo,2 ambientes usado,2021-12,144.49011699069595,%,False
+10,Cuota inicial como % del salario de bolsillo,2 ambientes usado,2022-03,121.9309399763488,%,False
+10,Cuota inicial como % del salario de bolsillo,2 ambientes usado,2022-06,93.8595696271552,%,False
+10,Cuota inicial como % del salario de bolsillo,2 ambientes usado,2024-09,68.12430079908921,%,False
+10,Cuota inicial como % del salario de bolsillo,2 ambientes usado,2024-12,55.191166893879306,%,False
+10,Cuota inicial como % del salario de bolsillo,2 ambientes usado,2025-03,56.69962187541937,%,True
+10,Cuota inicial como % del salario de bolsillo,2 ambientes usado,2025-06,53.51446086598727,%,True
+10,Cuota inicial como % del salario de bolsillo,2 ambientes usado,2025-09,58.38552981949543,%,True
+10,Cuota inicial como % del salario de bolsillo,2 ambientes usado,2025-12,58.92185624110427,%,True
+10,Cuota inicial como % del salario de bolsillo,2 ambientes usado,2026-03,54.590801065605916,%,True
+10,Cuota inicial como % del salario de bolsillo,2 ambientes usado,2026-06,54.0722831746253,%,True
+10,Cuota inicial como % del salario de bolsillo,2 ambientes a estrenar,2019-03,94.11924282253982,%,False
+10,Cuota inicial como % del salario de bolsillo,2 ambientes a estrenar,2019-06,99.3461733098482,%,False
+10,Cuota inicial como % del salario de bolsillo,2 ambientes a estrenar,2019-09,116.50998634278052,%,False
+10,Cuota inicial como % del salario de bolsillo,2 ambientes a estrenar,2019-12,144.14101149393068,%,False
+10,Cuota inicial como % del salario de bolsillo,2 ambientes a estrenar,2020-03,143.55540342766622,%,False
+10,Cuota inicial como % del salario de bolsillo,2 ambientes a estrenar,2020-06,200.74208496202795,%,False
+10,Cuota inicial como % del salario de bolsillo,2 ambientes a estrenar,2020-09,191.7578709522317,%,False
+10,Cuota inicial como % del salario de bolsillo,2 ambientes a estrenar,2020-12,210.08376275051955,%,False
+10,Cuota inicial como % del salario de bolsillo,2 ambientes a estrenar,2021-03,182.0063266122956,%,False
+10,Cuota inicial como % del salario de bolsillo,2 ambientes a estrenar,2021-06,146.34410789889492,%,False
+10,Cuota inicial como % del salario de bolsillo,2 ambientes a estrenar,2021-09,165.99280822026984,%,False
+10,Cuota inicial como % del salario de bolsillo,2 ambientes a estrenar,2021-12,173.22420970102786,%,False
+10,Cuota inicial como % del salario de bolsillo,2 ambientes a estrenar,2022-03,149.43330892043642,%,False
+10,Cuota inicial como % del salario de bolsillo,2 ambientes a estrenar,2022-06,116.81223591203175,%,False
+10,Cuota inicial como % del salario de bolsillo,2 ambientes a estrenar,2024-09,87.3046185992629,%,False
+10,Cuota inicial como % del salario de bolsillo,2 ambientes a estrenar,2024-12,72.00333139337143,%,False
+10,Cuota inicial como % del salario de bolsillo,2 ambientes a estrenar,2025-03,74.25289917053365,%,True
+10,Cuota inicial como % del salario de bolsillo,2 ambientes a estrenar,2025-06,71.83750000774062,%,True
+10,Cuota inicial como % del salario de bolsillo,2 ambientes a estrenar,2025-09,78.42761517806375,%,True
+10,Cuota inicial como % del salario de bolsillo,2 ambientes a estrenar,2025-12,80.98421024050026,%,True
+10,Cuota inicial como % del salario de bolsillo,2 ambientes a estrenar,2026-03,74.92816736900296,%,True
+10,Cuota inicial como % del salario de bolsillo,2 ambientes a estrenar,2026-06,74.20245272470386,%,True
 11,En dólar MEP,Salario RIPTE,2018-11,921.6656317528129,USD por mes,False
 11,En dólar MEP,Salario RIPTE,2018-12,902.5542372244959,USD por mes,False
 11,En dólar MEP,Salario RIPTE,2019-01,941.7480547450327,USD por mes,False
@@ -5979,7 +5931,7 @@
 11,En dólar MEP,Salario RIPTE,2026-06,1300.022599469496,USD por mes,False
 11,En dólar MEP,Salario RIPTE,2026-07,1277.2274184159164,USD por mes,False
 11,En dólar MEP,Salario RIPTE,2026-08,1294.5547882462688,USD por mes,False
-11,En dólar MEP,Salario RIPTE,2026-09,1313.998758934373,USD por mes,False
+11,En dólar MEP,Salario RIPTE,2026-09,1313.6573275302067,USD por mes,False
 11,En dólar MEP,Canasta básica total,2018-11,222.87124015796925,USD por mes,False
 11,En dólar MEP,Canasta básica total,2018-12,216.84729470957083,USD por mes,False
 11,En dólar MEP,Canasta básica total,2019-01,227.90090778565144,USD por mes,False
@@ -6074,8 +6026,8 @@
 11,En dólar MEP,Canasta básica total,2026-06,336.3053050397878,USD por mes,False
 11,En dólar MEP,Canasta básica total,2026-07,332.35034785238963,USD por mes,False
 11,En dólar MEP,Canasta básica total,2026-08,339.2769598880597,USD por mes,False
-11,En dólar MEP,Canasta básica total,2026-09,343.2869850552307,USD por mes,False
-11,En dólar MEP,Canasta básica total,2026-10,352.76735711039765,USD por mes,False
+11,En dólar MEP,Canasta básica total,2026-09,343.1977848512407,USD por mes,False
+11,En dólar MEP,Canasta básica total,2026-10,352.49555878458347,USD por mes,False
 11,En dólar blue,Salario RIPTE,2011-01,983.825,USD por mes,False
 11,En dólar blue,Salario RIPTE,2011-02,1004.3075,USD por mes,False
 11,En dólar blue,Salario RIPTE,2011-03,1072.385,USD por mes,False
@@ -6264,7 +6216,7 @@
 11,En dólar blue,Salario RIPTE,2026-06,1300.7046048449313,USD por mes,False
 11,En dólar blue,Salario RIPTE,2026-07,1267.5912421410367,USD por mes,False
 11,En dólar blue,Salario RIPTE,2026-08,1280.2239234317342,USD por mes,False
-11,En dólar blue,Salario RIPTE,2026-09,1303.5268086727222,USD por mes,False
+11,En dólar blue,Salario RIPTE,2026-09,1302.9541654707864,USD por mes,False
 11,En dólar blue,Canasta básica total,2016-04,244.244,USD por mes,False
 11,En dólar blue,Canasta básica total,2016-05,255.38466666666667,USD por mes,False
 11,En dólar blue,Canasta básica total,2016-06,275.3610793650794,USD por mes,False
@@ -6390,8 +6342,8 @@
 11,En dólar blue,Canasta básica total,2026-06,336.4817343002623,USD por mes,False
 11,En dólar blue,Canasta básica total,2026-07,329.84289578023225,USD por mes,False
 11,En dólar blue,Canasta básica total,2026-08,335.52112638376383,USD por mes,False
-11,En dólar blue,Canasta básica total,2026-09,340.55114972165256,USD por mes,False
-11,En dólar blue,Canasta básica total,2026-10,351.3099386861314,USD por mes,False
+11,En dólar blue,Canasta básica total,2026-09,340.4015445892518,USD por mes,False
+11,En dólar blue,Canasta básica total,2026-10,351.2586600496278,USD por mes,False
 11,Canastas por salario,RIPTE / canasta básica total,2016-04,4.828856935414313,Canastas,False
 11,Canastas por salario,RIPTE / canasta básica total,2016-05,4.7099434317382665,Canastas,False
 11,Canastas por salario,RIPTE / canasta básica total,2016-06,4.635835613936749,Canastas,False
@@ -7494,178 +7446,179 @@
 12,Saldo de préstamos hipotecarios · USD MEP,Saldo,2026-06,5378.372339769292,USD millones,False
 12,Saldo de préstamos hipotecarios · USD MEP,Saldo,2026-07,5415.713197274253,USD millones,False
 12,Saldo de préstamos hipotecarios · USD MEP,Saldo,2026-08,5636.200839552239,USD millones,False
-12,Saldo de préstamos hipotecarios · USD MEP,Saldo,2026-09,5920.705653021442,USD millones,False
-12,Saldo de préstamos hipotecarios · USD MEP,Saldo,2026-10,6189.499098465191,USD millones,False
-12,Saldo de préstamos hipotecarios · USD MEP,Saldo,2026-11,6206.821681769097,USD millones,False
-12,Saldo real · ARS de 2026-10,Saldo,2012-07,12826439.142222406,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2012-08,12862970.167323997,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2012-09,12930139.643703282,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2012-10,13060524.402711531,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2012-11,13142450.83723154,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2012-12,13505063.72102301,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2013-01,13386158.09716667,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2013-02,13394200.486048276,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2013-03,13386035.071980128,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2013-04,13294224.710867902,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2013-05,13352067.719847182,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2013-06,13474845.904711548,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2013-07,13370345.954637488,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2013-08,13315183.65242874,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2013-09,13214565.954827856,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2013-10,13137677.815323373,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2013-11,13071678.919415014,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2013-12,13246304.713415937,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2014-01,12717805.194472594,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2014-02,12278960.413057499,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2014-03,11888103.959146554,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2014-04,11593349.7311186,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2014-05,11391101.458189053,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2014-06,11305452.366159083,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2014-07,11108019.45537878,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2014-08,10908795.94437885,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2014-09,10767358.326540701,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2014-10,10624122.73368221,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2014-11,10463688.097663516,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2014-12,10472858.518666275,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2015-01,10273922.99079612,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2015-02,10111193.066306412,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2015-03,9998019.931702262,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2015-04,9815645.7212306,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2015-05,9667810.025357125,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2015-06,9758016.848827796,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2015-07,9719941.02413501,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2015-08,9528939.9004185,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2015-09,9498415.90677369,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2015-10,9501064.347554794,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2015-11,9536473.536498133,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2015-12,9521413.566322649,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2016-01,9113378.949252179,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2016-02,8737778.607706055,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2016-03,8437309.829107827,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2016-04,7925515.158971411,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2016-05,7541945.060333625,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2016-06,7382001.733123981,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2016-07,7213399.85037454,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2016-08,7304263.970990305,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2016-09,7303912.809320917,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2016-10,7173401.879191448,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2016-11,7185309.497336011,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2016-12,7470078.3067857865,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2017-01,7530955.274707866,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2017-02,7540504.75720908,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2017-03,7582230.310409497,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2017-04,7667864.681075993,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2017-05,7891881.670207005,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2017-06,8190422.970653789,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2017-07,8593813.497670026,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2017-08,9195380.706462238,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2017-09,9942072.657493558,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2017-10,10731640.825552048,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2017-11,11644450.877559207,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2017-12,12559950.729267722,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2018-01,13380463.93456495,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2018-02,13956871.160683557,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2018-03,14964770.265349822,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2018-04,15734378.723823572,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2018-05,16335674.911269015,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2018-06,16253904.861844854,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2018-07,16185449.248775177,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2018-08,15922721.704088442,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2018-09,15193119.225257766,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2018-10,14572223.358375987,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2018-11,14294442.67962197,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2018-12,14021721.483548883,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2019-01,13542401.908603154,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2019-02,13117924.399054604,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2019-03,12647541.86624902,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2019-04,12202854.774188962,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2019-05,11849079.452112867,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2019-06,11522592.632143658,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2019-07,11266116.606827648,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2019-08,10887533.29527293,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2019-09,10433697.079263903,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2019-10,10174043.031855494,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2019-11,9801722.015010893,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2019-12,9503098.346066488,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2020-01,9251881.054957632,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2020-02,9051636.94632631,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2020-03,8784823.94345124,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2020-04,8610577.279047506,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2020-05,8496013.136475539,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2020-06,8379842.814636637,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2020-07,8227073.31255145,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2020-08,8055008.848915298,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2020-09,7873119.353195922,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2020-10,7713281.944828215,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2020-11,7511653.499507371,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2020-12,7304522.791927549,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2021-01,7138847.650746945,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2021-02,7018916.913031267,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2021-03,6961394.676262502,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2021-04,6764417.502899188,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2021-05,6598596.228367692,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2021-06,6540365.351675063,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2021-07,6452484.573044218,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2021-08,6420314.241728978,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2021-09,6443202.603144633,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2021-10,6373609.666001042,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2021-11,6435495.00910493,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2021-12,6527810.305050524,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2022-01,6378278.21960103,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2022-02,6257580.838323353,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2022-03,6107762.5257126065,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2022-04,5923281.965382468,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2022-05,5706900.482868104,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2022-06,5731436.760634282,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2022-07,5432638.018702514,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2022-08,5303819.915254237,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2022-09,5101531.805157593,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2022-10,4814744.630071599,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2022-11,4549351.081952118,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2022-12,4415381.274761635,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2023-01,4169818.270362404,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2023-02,3978537.7311535664,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2023-03,3809626.9526362824,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2023-04,3591557.28786572,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2023-05,3450522.717458359,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2023-06,3325180.6523115896,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2023-07,3230414.5700337966,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2023-08,3075182.3738743104,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2023-09,2906773.725863299,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2023-10,2908103.307500692,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2023-11,2800335.412286436,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2023-12,2342452.0061278087,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2024-01,1923206.533205466,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2024-02,1696367.4513387745,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2024-03,1476115.9654900504,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2024-04,1344026.386740705,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2024-05,1288006.830236042,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2024-06,1298441.5193158907,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2024-07,1348878.6483407447,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2024-08,1495652.1806611826,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2024-09,1749526.239749303,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2024-10,2168422.7981997966,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2024-11,2547731.480773885,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2024-12,3012442.70676043,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2025-01,3286275.4214246874,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2025-02,3630941.6297302516,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2025-03,3977672.431015108,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2025-04,4464719.506986394,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2025-05,4984196.531065856,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2025-06,5517326.045347861,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2025-07,6045945.429505939,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2025-08,6568664.979819453,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2025-09,7136439.668512173,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2025-10,7749150.813399953,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2025-11,7934077.411764706,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2025-12,8180318.738628339,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2026-01,8310675.381347664,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2026-02,8356201.2142793955,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2026-03,8426505.177486204,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2026-04,8412841.82116874,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2026-05,8444984.473184127,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2026-06,8611221.556620697,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2026-07,8709163.646510534,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2026-08,8958533.50727875,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2026-09,9286567.247658197,ARS millones a precios constantes,False
-12,Saldo real · ARS de 2026-10,Saldo,2026-10,9596115.0,ARS millones a precios constantes,False
+12,Saldo de préstamos hipotecarios · USD MEP,Saldo,2026-09,5919.167208003118,USD millones,False
+12,Saldo de préstamos hipotecarios · USD MEP,Saldo,2026-10,6184.730245965994,USD millones,False
+12,Saldo de préstamos hipotecarios · USD MEP,Saldo,2026-11,6189.85689954875,USD millones,False
+12,Saldo real · ARS de 2026-11,Saldo,2012-07,13034374.99607164,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2012-08,13071498.24398834,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2012-09,13139756.638520868,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2012-10,13272255.130412629,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2012-11,13355509.715553863,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2012-12,13724001.099120043,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2013-01,13603167.83641164,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2013-02,13611340.604502989,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2013-03,13603042.816801956,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2013-04,13509744.071765048,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2013-05,13568524.802845368,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2013-06,13693293.406595351,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2013-07,13587099.355289843,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2013-08,13531042.789265336,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2013-09,13428793.927579783,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2013-10,13350659.315787742,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2013-11,13283590.478594694,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2013-12,13461047.219141038,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2014-01,12923979.928775568,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2014-02,12478020.813965283,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2014-03,12080827.989564002,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2014-04,11781295.35254808,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2014-05,11575768.331179151,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2014-06,11488730.73865542,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2014-07,11288097.143692521,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2014-08,11085643.920189576,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2014-09,10941913.386016253,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2014-10,10796355.728945486,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2014-11,10633320.206378471,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2014-12,10642639.293686844,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2015-01,10440478.72195303,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2015-02,10275110.70083957,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2015-03,10160102.859648835,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2015-04,9974772.089156564,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2015-05,9824539.754488043,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2015-06,9916208.966128433,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2015-07,9877515.875097739,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2015-08,9683418.336132497,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2015-09,9652399.502679823,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2015-10,9655090.878665956,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2015-11,9691074.10377444,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2015-12,9675769.988850541,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2016-01,9261120.517449867,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2016-02,8879431.129921516,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2016-03,8574091.30088285,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2016-04,8053999.670027229,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2016-05,7664211.323667949,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2016-06,7501675.07476412,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2016-07,7330339.902123294,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2016-08,7422677.066683262,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2016-09,7422320.212155503,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2016-10,7289693.503719049,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2016-11,7301794.162248301,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2016-12,7591179.502044955,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2017-01,7653043.377101929,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2017-02,7662747.671065287,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2017-03,7705149.658187539,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2017-04,7792172.290692401,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2017-05,8019820.93186612,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2017-06,8323202.0354359355,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2017-07,8733132.129103502,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2017-08,9344451.646375163,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2017-09,10103248.596048634,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2017-10,10905616.850660903,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2017-11,11833224.92536647,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2017-12,12763566.405468727,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2018-01,13597381.362877063,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2018-02,14183133.016346002,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2018-03,15207371.680152493,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2018-04,15989456.648292558,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2018-05,16600500.750554116,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2018-06,16517405.085746132,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2018-07,16447839.704314668,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2018-08,16180852.951306127,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2018-09,15439422.519859461,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2018-10,14808460.997903794,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2018-11,14526177.076903109,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2018-12,14249034.660400912,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2019-01,13761944.59483205,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2019-02,13330585.666956153,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2019-03,12852577.526410962,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2019-04,12400681.388320427,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2019-05,12041170.836625958,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2019-06,11709391.174666243,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2019-07,11448757.287552053,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2019-08,11064036.571588507,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2019-09,10602842.98850066,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2019-10,10338979.558780087,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2019-11,9960622.658734754,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2019-12,9657157.851350207,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2020-01,9401867.950427426,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2020-02,9198377.583871758,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2020-03,8927239.141258067,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2020-04,8750167.676569428,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2020-05,8633746.277081337,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2020-06,8515692.659746652,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2020-07,8360446.5344532635,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2020-08,8185592.647286022,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2020-09,8000754.449500614,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2020-10,7838325.836542335,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2020-11,7633428.691119053,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2020-12,7422940.083496869,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2021-01,7254579.099303952,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2021-02,7132704.104100038,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2021-03,7074249.3454298135,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2021-04,6874078.876072347,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2021-05,6705569.389487315,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2021-06,6646394.5027751345,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2021-07,6557089.044656975,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2021-08,6524397.18392608,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2021-09,6547656.600076505,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2021-10,6476935.456838765,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2021-11,6539824.054354552,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2021-12,6633635.919977321,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2022-01,6481679.694708395,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2022-02,6359025.62749825,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2022-03,6206778.534895681,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2022-04,6019307.267448353,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2022-05,5799417.915928032,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2022-06,5824351.9636295,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2022-07,5520709.245061368,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2022-08,5389802.806570548,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2022-09,5184235.302214119,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2022-10,4892798.876041109,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2022-11,4623102.899677717,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2022-12,4486961.240585136,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2023-01,4237417.290856702,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2023-02,4043035.80665416,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2023-03,3871386.730580876,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2023-04,3649781.8288330133,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2023-05,3506460.876095003,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2023-06,3379086.8277102886,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2023-07,3282784.4448259217,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2023-08,3125035.7014863947,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2023-09,2953896.8962094835,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2023-10,2955248.0323632914,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2023-11,2845733.057615859,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2023-12,2380426.673344033,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2024-01,1954384.6012706785,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2024-02,1723868.1169970273,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2024-03,1500046.023572522,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2024-04,1365815.0742496853,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2024-05,1308887.356548848,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2024-06,1319491.207619754,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2024-07,1370745.9983021573,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2024-08,1519898.9501502689,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2024-09,1777888.6892538103,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2024-10,2203576.190427384,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2024-11,2589034.0367646124,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2024-12,3061278.930084498,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2025-01,3339550.884564593,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2025-02,3689804.650065285,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2025-03,4042156.4787000986,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2025-04,4537099.319698911,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2025-05,5064997.846999908,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2025-06,5606770.191886358,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2025-07,6143959.290661826,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2025-08,6675152.91041994,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2025-09,7252132.080058481,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2025-10,7874776.19337674,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2025-11,8062700.729805522,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2025-12,8312933.998624878,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2026-01,8445403.91842042,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2026-02,8491667.793519419,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2026-03,8563111.489621406,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2026-04,8549226.62976498,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2026-05,8581890.362472963,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2026-06,8750822.398850292,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2026-07,8850352.277202945,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2026-08,9103764.798162982,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2026-09,9437116.458437487,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2026-10,9751682.44502783,ARS millones a precios constantes,False
+12,Saldo real · ARS de 2026-11,Saldo,2026-11,10072312.0,ARS millones a precios constantes,False
