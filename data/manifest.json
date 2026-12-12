@@ -292,5 +292,21 @@
     "downloaded_at": "2026-12-07T23:02:10-03:00",
     "checked_at": "2026-12-07T23:02:10-03:00",
     "status": "actualizado"
+  },
+  "mortgage_rate": {
+    "id": "mortgage_rate",
+    "filename": "tasa_hipotecarios_uva.json",
+    "page": "https://www.bcra.gob.ar/PublicacionesEstadisticas/Principales_variables.asp",
+    "url": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/1240",
+    "since": "2016-05-01",
+    "aggregate": "last",
+    "provider": "BCRA",
+    "format": "bcra",
+    "title": "Tasa de interés de préstamos hipotecarios en UVA · TNA promedio mensual",
+    "path": "data/raw/mortgage_rate/ab7f00ac0f37daea.json",
+    "sha256": "ab7f00ac0f37daea962a1d43cf004cabf7a75c27ac55a3bb0a0754d152cad545",
+    "downloaded_at": "2026-12-12T10:09:47-03:00",
+    "checked_at": "2026-12-12T10:09:47-03:00",
+    "status": "actualizado"
   }
 }

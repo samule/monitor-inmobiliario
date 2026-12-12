@@ -52,9 +52,13 @@ Charts 9 to 12 were added to compare the monitor with a real-estate video (Augus
   of the Colegio figures.
 - **10 · UVA payment vs rent.** A UVA loan payment is fixed in UVA, so in pesos it follows the
   UVA (BCRA series 31). The chart compares it with the 2-room rent and RIPTE from April 2016.
-  Other views estimate the first payment of a new loan each quarter. The loan settings
-  (`mortgage_rate_pct`, `mortgage_years`, `mortgage_ltv`) are assumptions in `config/settings.json`,
-  not a bank offer.
+  Other views estimate the first payment of a new loan each quarter, as a share of the 2-room rent and of
+  take-home pay (RIPTE × `net_salary_share`, 83%: RIPTE is gross pay before the employee's 17% contributions).
+  The rate is the BCRA's average nominal rate on UVA mortgages (series 1240), averaged over the quarter.
+  Months below `mortgage_rate_floor_pct` (3%) are dropped: from mid-2022 to mid-2024 almost no loans were
+  given and the series shows 0.2% to 2%. Quarters with a dropped month have no value. Term and loan-to-value
+  (`mortgage_years`, `mortgage_ltv`) are assumptions in `config/settings.json`. The average rate is not a bank offer:
+  each bank charges differently, and the total financial cost adds insurance and fees.
 - **11 · Salary and basic basket in USD.** RIPTE and INDEC's basic total basket per adult
   equivalent, divided by the monthly average MEP or blue dollar.
 - **12 · Mortgage credit.** Deeds with a mortgage, their share of sales, and the national
@@ -74,8 +78,10 @@ Four signals are computed from the monitor data on every weekly run; the fifth i
    average since 2017. Green at 5% or more below; red at 5% or more above (buying at a peak, as in late 2017).
 3. **Employability.** Chosen by the reader (stable, some risk, high risk) and kept only in that browser.
    High risk turns the whole light red.
-4. **Mortgage rate vs rental return.** Gross rental yield of a used 2-room flat minus the assumed real UVA
-   rate (`mortgage_rate_pct`). Green with 1 p.p. or more in favour of rent; red if the rent yields less.
+4. **Mortgage rate vs rental return.** Gross rental yield of a used 2-room flat minus the BCRA's average rate
+   on UVA mortgages for the same quarter. Green with 1 p.p. or more in favour of rent; red if the rent yields less.
+   The margin partly covers that the yield is gross (no vacancy, taxes or upkeep) and the rate excludes insurance and fees.
+   Quarters without a representative rate (mid-2022 to mid-2024) have no signal.
 5. **Devaluation in MEP dollars.** 12-month change of the MEP dollar against 12-month IPCBA inflation.
    Green if the dollar kept up with prices; red if it fell 10% or more behind (accumulated appreciation).
 
@@ -85,6 +91,6 @@ historical averages. Thresholds are in `config/settings.json` under `semaforo`. 
 financial advice.
 
 Chart 7 also shows returns for 1, 2 and 3 rooms with the US 10-year Treasury yield and the
-assumed UVA rate as references. Chart 8 adds a blue-dollar view that starts in 2015.
+BCRA's average UVA mortgage rate as references. Chart 8 adds a blue-dollar view that starts in 2015.
 There is no public official series for the number of properties listed for sale,
 so the monitor has no stock-of-listings chart.

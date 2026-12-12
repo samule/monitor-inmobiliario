@@ -414,6 +414,18 @@ def merge_deeds(idecba,colegio,tolerance):
             merged[k]={'sales':ide['values'][0],'amount':ide['values'][1],'mortgages':ide['values'][2],'source':'IDECBA','provisional':ide['provisional']}
     return merged,rejected
 
+def mortgage_rates(data,settings):
+    """TNA mensual de los préstamos hipotecarios en UVA (BCRA, serie 1240). Se descartan los meses bajo
+    `mortgage_rate_floor_pct`: entre mediados de 2022 y de 2024 casi no se dieron créditos y la serie
+    marca tasas de 0,2% a 2%, que no representan una oferta disponible."""
+    floor=settings['mortgage_rate_floor_pct']
+    return {k:r['values'][0] for k,r in data['mortgage_rate'].items() if r['values'][0]>=floor}
+
+def quarter_rate(rates,key):
+    """Promedio de la tasa en los tres meses del trimestre; sin dato si falta alguno."""
+    months=quarter_months(key)
+    return mean(rates[m] for m in months) if all(m in rates for m in months) else None
+
 def french_payment(principal,annual_rate_pct,years):
     r=annual_rate_pct/100/12; n=years*12
     return principal*r/(1-(1+r)**-n) if r else principal/n
@@ -460,8 +472,8 @@ def build_charts(ds,settings):
                 provisional=r['provisional'] or any(rent[m]['provisional'] for m in months)
                 yp.append([k,result*100,provisional]); ap.append([k,1/result,provisional])
         ratios.append(line(name,rp)); yields.append(line(name,yp)); years.append(line(name,ap))
-    c.append({'id':6,'title':'Salarios para comprar 1 m²','intro':'Monoambientes · RIPTE convertido al dólar MEP','sources':['new1','used1','ripte','fx'],'note':'Precio del m² / promedio trimestral de RIPTE mensual en USD MEP. Sólo trimestres con los tres meses de RIPTE y de cotizaciones. RIPTE es remuneración imponible de trabajadores estables, no el salario de toda la economía. Se muestran usados y a estrenar porque el video no precisa el tipo.','views':[chart('Acceso al m²','Salarios RIPTE',ratios,'Trimestral')]})
-    c.append({'id':7,'title':'Rentabilidad y recuperación','intro':'Estimación bruta · monoambiente de 30 m² · dólar MEP','sources':['new1','used1','rent','fx'],'note':'Estimación comparable, no réplica exacta del video: el alquiler publicado mezcla usados y a estrenar. Se aplica el mismo alquiler de una unidad base de 30 m² a ambos precios de compra. Rendimiento = 12 × promedio trimestral del alquiler mensual en USD / (precio del m² × 30). Años = 100 / rendimiento en %. Excluye vacancia, impuestos, mantenimiento, gastos de compra y apreciación.','views':[chart('Rendimiento bruto anualizado','% anual',yields,'Trimestral'),chart('Años para recuperar la inversión','Años',years,'Trimestral')]})
+    c.append({'id':6,'title':'Salarios para comprar 1 m²','intro':'Monoambientes · RIPTE convertido al dólar MEP','sources':['new1','used1','ripte','fx'],'note':'Precio del m² / promedio trimestral de RIPTE mensual en USD MEP. Sólo trimestres con los tres meses de RIPTE y de cotizaciones. RIPTE es remuneración imponible de trabajadores estables, no el salario de toda la economía. Se muestran usados y a estrenar.','views':[chart('Acceso al m²','Salarios RIPTE',ratios,'Trimestral')]})
+    c.append({'id':7,'title':'Rentabilidad y recuperación','intro':'Estimación bruta · monoambiente de 30 m² · dólar MEP','sources':['new1','used1','rent','fx'],'note':'Estimación: el alquiler publicado mezcla usados y a estrenar. Se aplica el mismo alquiler de una unidad base de 30 m² a ambos precios de compra. Rendimiento = 12 × promedio trimestral del alquiler mensual en USD / (precio del m² × 30). Años = 100 / rendimiento en %. Excluye vacancia, impuestos, mantenimiento, gastos de compra y apreciación.','views':[chart('Rendimiento bruto anualizado','% anual',yields,'Trimestral'),chart('Años para recuperar la inversión','Años',years,'Trimestral')]})
     costs=data['cost_m2']
     eligible=[k for k in costs if k in fx and fx[k]['observations']>=10]
     labels=['Total Ciudad','Tipo I · sencilla','Tipo II · sencilla con local','Tipo III · confortable','Tipo IV · suntuosa']
@@ -476,7 +488,7 @@ def build_charts(ds,settings):
     fxb=data['fx_blue']; blue_label=settings['long_exchange_label']
     areas=settings['rent_areas_m2']; rooms=['1 ambiente','2 ambientes','3 ambientes']
     # 7 · Rentabilidad por tipología, con referencias de tasa.
-    ust=data['ust10']; rate=settings['mortgage_rate_pct']
+    ust=data['ust10']; rates=mortgage_rates(data,settings)
     for kind,prefix in [('usados','used'),('a estrenar','new')]:
         lines=[]
         for i in range(3):
@@ -489,12 +501,13 @@ def build_charts(ds,settings):
             lines.append(line(rooms[i],pts))
         span=sorted({p[0] for ln in lines for p in ln['points']})
         lines.append(line('Bono EE.UU. 10 años',[[k,mean(ust[m]['values'][0] for m in quarter_months(k)),False] for k in span if all(m in ust for m in quarter_months(k))]))
-        lines.append(line(f'Tasa UVA supuesta ({fmt_pct(rate)})',[[k,rate,False] for k in span]))
+        lines.append(line('Tasa crédito UVA (BCRA)',[[k,quarter_rate(rates,k),False] for k in span if quarter_rate(rates,k) is not None]))
         c[6]['views'].append(chart(f'Por tipología · {kind}','% anual',lines,'Trimestral'))
     c[6]['intro']='Estimación bruta · 1, 2 y 3 ambientes · dólar MEP'
     c[6]['sources']+=['new2','new3','used2','used3','ust10']
     c[6]['note']+=(f' Las vistas por tipología usan el alquiler de 1, 2 y 3 ambientes sobre unidades base de {areas[0]}, {areas[1]} y {areas[2]} m² y el precio publicado del mismo tipo. '
-                   f'Referencias: rendimiento nominal en USD del bono del Tesoro de EE.UU. a 10 años (FRED) y la tasa real del crédito UVA supuesta en el gráfico 10 ({fmt_pct(rate)}); no son comparables uno a uno.')
+                   'Referencias: rendimiento nominal en USD del bono del Tesoro de EE.UU. a 10 años (FRED) y la tasa nominal anual promedio de los préstamos hipotecarios en UVA informada por el BCRA (una tasa real, por encima de la inflación), promedio de los tres meses del trimestre; no son comparables uno a uno. '
+                   f'La tasa no se muestra en trimestres con algún mes bajo {fmt_pct(settings["mortgage_rate_floor_pct"])} (mediados de 2022 a mediados de 2024, casi sin crédito). Es un promedio de mercado: cada banco cobra distinto y el costo financiero total suma seguros y comisiones.')
     # 8 · Costo de construcción con dólar blue: historia desde 2015.
     c[7]['views'].append(chart('Costo por m² · USD blue','USD blue / m²',[line('Total Ciudad',[[k,costs[k]['values'][0]/fxb[k]['values'][0],costs[k]['provisional'] or fxb[k]['provisional']] for k in costs if usable_fx(fxb,k)])],'Mensual'))
     c[7]['note']+=f' La vista en dólar blue ({blue_label.lower()}, mercado informal) permite ver la historia desde 2015, antes de la cobertura MEP.'
@@ -517,26 +530,30 @@ def build_charts(ds,settings):
     def relative(a,b):
         other={k:(v,p) for k,v,p in b}
         return [[k,100*v/other[k][0],p or other[k][1]] for k,v,p in a if k in other]
-    payment_rent=[]; payment_wage=[]
+    net=settings['net_salary_share']; payment_rent=[]; payment_wage=[]
     for name,sid in [('2 ambientes usado','used2'),('2 ambientes a estrenar','new2')]:
         pr=[]; pw=[]
         for k,r in data[sid].items():
             months=quarter_months(k)
-            if not all(usable_fx(fx,m) and m in rent and m in wage for m in months): continue
+            q_rate=quarter_rate(rates,k)
+            if q_rate is None or not all(usable_fx(fx,m) and m in rent and m in wage for m in months): continue
             principal=r['values'][0]*areas[1]*mean(fx[m]['values'][0] for m in months)*ltv
-            payment=french_payment(principal,rate,yrs)
+            payment=french_payment(principal,q_rate,yrs)
             provisional=r['provisional'] or any(rent[m]['provisional'] for m in months)
             pr.append([k,100*payment/mean(rent[m]['values'][1] for m in months),provisional])
-            pw.append([k,100*payment/mean(wage[m]['values'][0] for m in months),provisional])
+            pw.append([k,100*payment/(net*mean(wage[m]['values'][0] for m in months)),provisional])
         payment_rent.append(line(name,pr)); payment_wage.append(line(name,pw))
-    c.append({'id':10,'title':'Cuota UVA frente al alquiler','intro':f'2 ambientes · crédito de {fmt_pct(100*ltv)} del valor a {yrs} años · UVA + {fmt_pct(rate)}','sources':['uva','rent','ripte','used2','new2','fx'],
+    c.append({'id':10,'title':'Cuota UVA frente al alquiler','intro':f'2 ambientes · crédito de {fmt_pct(100*ltv)} del valor a {yrs} años · UVA + tasa promedio del BCRA','sources':['uva','rent','ripte','used2','new2','fx','mortgage_rate'],
               'note':f'Base 100 = {ub}, primer mes completo de la UVA. La cuota de un crédito UVA por sistema francés es fija en UVA, así que en pesos sigue al valor de la UVA (BCRA). El alquiler es el publicado para 2 ambientes (unidad base de {areas[1]} m², IDECBA) y el salario es RIPTE. '
                       'Índice relativo = índice de la cuota / índice del alquiler (o del salario) × 100: 100 significa que se movieron igual desde la base; más de 100, que la cuota subió más. '
-                      f'Las otras vistas calculan la cuota inicial de un crédito nuevo en cada trimestre: precio publicado del m² × {areas[1]} m² × dólar MEP × {fmt_pct(100*ltv)}, a {yrs} años y tasa real de {fmt_pct(rate)} constante (supuesto; las tasas reales cambiaron y hubo años casi sin crédito). Excluye seguros, gastos e impuestos.',
+                      f'Las otras vistas calculan la cuota inicial de un crédito nuevo en cada trimestre: precio publicado del m² × {areas[1]} m² × dólar MEP × {fmt_pct(100*ltv)}, a {yrs} años, con la tasa nominal anual promedio de los préstamos hipotecarios en UVA del trimestre (BCRA). '
+                      f'No se calcula en trimestres con algún mes de tasa bajo {fmt_pct(settings["mortgage_rate_floor_pct"])} (mediados de 2022 a mediados de 2024, casi sin crédito). '
+                      f'El salario de bolsillo se estima como RIPTE × {fmt_pct(100*net)}: el RIPTE es remuneración bruta y el trabajador aporta 11% de jubilación, 3% de PAMI y 3% de obra social. Los bancos suelen pedir que la cuota no supere el 25% a 30% del ingreso neto. '
+                      'La tasa es un promedio de mercado: cada banco cobra distinto según el perfil (por ejemplo, si cobrás el sueldo ahí). Excluye seguros, gastos e impuestos.',
               'views':[chart(f'Cuota frente a alquiler y salario · {ub} = 100','Índice relativo',[line('Cuota UVA / alquiler 2 ambientes',relative(idx(uva),idx(rent,1))),line('Cuota UVA / salario RIPTE',relative(idx(uva),idx(wage)))],'Mensual'),
                        chart(f'Cuota, alquiler y salario · base {ub} = 100','Índice',[line('Cuota de un crédito UVA',idx(uva)),line('Alquiler 2 ambientes',idx(rent,1)),line('Salario RIPTE',idx(wage))],'Mensual'),
                        chart('Cuota inicial como % del alquiler','%',payment_rent,'Trimestral'),
-                       chart('Cuota inicial como % del salario RIPTE','%',payment_wage,'Trimestral')]})
+                       chart('Cuota inicial como % del salario de bolsillo','%',payment_wage,'Trimestral')]})
     # 11 · Salario y canasta básica en dólares.
     cbt=data['cbt']
     def in_usd(series,rates,col):
@@ -576,7 +593,7 @@ def build_semaforo(ds,settings):
     la historia disponible; la historia trimestral usa esos mismos promedios (mirada retrospectiva)."""
     data={s:rows for s,(rows,_) in ds.items()}
     cfg=settings['semaforo']; fx=data['fx']; fxb=data['fx_blue']; ipc=data['ipc']; wage=data['ripte']; rent=data['rent']
-    rate=settings['mortgage_rate_pct']; area=settings['rent_areas_m2'][1]; start=settings['price_history_start']
+    rates=mortgage_rates(data,settings); area=settings['rent_areas_m2'][1]; start=settings['price_history_start']
     # 1 · Salario RIPTE en dólar blue (historia desde 2011, incluye el pico de 2017) frente a su promedio.
     salary={k:wage[k]['values'][0]/fxb[k]['values'][0] for k in wage if usable_fx(fxb,k)}
     salary_avg=mean(salary.values())
@@ -587,12 +604,15 @@ def build_semaforo(ds,settings):
     quarters=sorted(set.intersection(*(set(k for k in data[i] if k>=start) for i in ids)))
     price_dev={k:mean(100*(data[i][k]['values'][0]/avgs[i]-1) for i in ids) for k in quarters}
     latest_price={i:data[i][quarters[-1]]['values'][0] for i in ids}
-    # 4 · Rendimiento bruto del alquiler de un 2 ambientes usado (como el gráfico 7) menos la tasa real del crédito.
+    # 4 · Rendimiento bruto del alquiler de un 2 ambientes usado (como el gráfico 7) menos la tasa del crédito UVA
+    # del mismo trimestre (BCRA). Sin tasa representativa, el trimestre queda sin señal.
     yields={}
     for k,r in data['used2'].items():
         months=quarter_months(k)
         if all(m in rent and usable_fx(fx,m) for m in months):
             yields[k]=100*12*mean(rent[m]['values'][1]/fx[m]['values'][0] for m in months)/(r['values'][0]*area)
+    yield_rate={k:quarter_rate(rates,k) for k in yields if quarter_rate(rates,k) is not None}
+    spread={k:yields[k]-yield_rate[k] for k in yield_rate}
     # 5 · Devaluación real de 12 meses: variación del dólar MEP frente a la inflación (IPCBA).
     # Antes de la cobertura MEP la historia usa el dólar blue.
     deval={}; deval_parts={}
@@ -603,10 +623,10 @@ def build_semaforo(ds,settings):
         if rates is None: continue
         d=rates[k]['values'][0]/rates[prev]['values'][0]-1; i=ipc[k]['values'][0]/ipc[prev]['values'][0]-1
         deval[k]=100*((1+d)/(1+i)-1); deval_parts[k]=(100*d,100*i,'MEP' if rates is fx else 'blue')
-    if not (salary and quarters and yields and deval): raise ValueError('Sin datos para el semáforo')
+    if not (salary and quarters and spread and deval): raise ValueError('Sin datos para el semáforo')
     def yield_signal(spread): return 'verde' if spread>=cfg['yield_spread_pp'] else 'rojo' if spread<0 else 'amarillo'
     def deval_signal(real): return 'verde' if real>=0 else 'rojo' if real<=-cfg['real_fx_band_pct'] else 'amarillo'
-    sk=max(salary); pk=quarters[-1]; yk=max(yields); dk=max(k for k in deval if deval_parts[k][2]=='MEP')
+    sk=max(salary); pk=quarters[-1]; yk=max(spread); dk=max(k for k in deval if deval_parts[k][2]=='MEP')
     d,i,_=deval_parts[dk]
     indicators=[
         {'id':'salario','title':'Salarios en dólares','period':sk,'frequency':'Mensual','status':band_signal(salary_dev[sk],cfg['salary_band_pct']),
@@ -620,23 +640,25 @@ def build_semaforo(ds,settings):
         {'id':'empleo','title':'Tu empleabilidad','status':None,'personal':True,
          'rule':'Señal personal: no hay un dato público que la mida. Elegí tu situación; se guarda sólo en este navegador.',
          'why':'Es un factor transversal: si hay riesgo de perder el trabajo, aumenta la probabilidad de tener que vender en un momento desfavorable.'},
-        {'id':'rentabilidad','title':'Tasa del crédito vs. alquiler','period':yk,'frequency':'Trimestral','status':yield_signal(yields[yk]-rate),
-         'value':yields[yk]-rate,'unit':'p.p.','current':yields[yk],'average':rate,'value_unit':'% anual','sources':['used2','rent','fx'],
-         'rule':f"Rendimiento bruto del alquiler de un 2 ambientes usado menos la tasa real supuesta del crédito UVA ({fmt_pct(rate)}). Verde con {fmt_pct(cfg['yield_spread_pp']).replace('%',' p.p.')} o más a favor del alquiler; rojo si el alquiler rinde menos que la tasa.",
-         'why':'Si el alquiler rinde más que la tasa real del crédito (por ejemplo 6% contra 4,5%), endeudarse para comprar es coherente: es más barato pagar el crédito que alquilar lo mismo.'},
+        {'id':'rentabilidad','title':'Tasa del crédito vs. alquiler','period':yk,'frequency':'Trimestral','status':yield_signal(spread[yk]),
+         'value':spread[yk],'unit':'p.p.','current':yields[yk],'average':yield_rate[yk],'value_unit':'% anual','sources':['used2','rent','fx','mortgage_rate'],
+         'rule':f"Rendimiento bruto del alquiler de un 2 ambientes usado menos la tasa nominal anual promedio de los préstamos hipotecarios en UVA del mismo trimestre (BCRA). Verde con {fmt_pct(cfg['yield_spread_pp']).replace('%',' p.p.')} o más a favor del alquiler; rojo si el alquiler rinde menos que la tasa.",
+         'why':'Si el alquiler rinde más que la tasa real del crédito (por ejemplo 8% contra 7%), endeudarse para comprar es coherente: es más barato pagar el crédito que alquilar lo mismo. '
+               'El margen de 1 p.p. cubre en parte que el rendimiento es bruto (no descuenta vacancia, ABL ni mantenimiento) y que la tasa no incluye seguros ni comisiones. '
+               'La tasa es un promedio de mercado: comparala con el costo financiero total (CFT) que te ofrezca tu banco.'},
         {'id':'devaluacion','title':'Devaluación en dólar MEP','period':dk,'frequency':'Mensual','status':deval_signal(deval[dk]),
          'value':deval[dk],'unit':'%','current':d,'average':i,'value_unit':'% en 12 meses','sources':['fx','ipc'],
          'rule':f"Variación del dólar MEP en 12 meses frente a la inflación (IPCBA). Verde si el dólar subió al menos como los precios; rojo si quedó {fmt_pct(cfg['real_fx_band_pct'])} o más atrás.",
          'why':'Si el dólar sube mucho menos que los precios, el atraso cambiario se acumula y crece el riesgo de un salto devaluatorio que dispare la inflación y la cuota UVA por encima de los sueldos.'},
     ]
-    periods=[k for k in sorted(set(quarters)|set(yields)) if k>=start]
+    periods=[k for k in sorted(set(quarters)|set(spread)) if k>=start]
     history={'periods':periods,'rows':{
         'salario':[band_signal(salary_dev[k],cfg['salary_band_pct']) if k in salary_dev else None for k in periods],
         'precio':[band_signal(price_dev[k],cfg['price_band_pct']) if k in price_dev else None for k in periods],
-        'rentabilidad':[yield_signal(yields[k]-rate) if k in yields else None for k in periods],
+        'rentabilidad':[yield_signal(spread[k]) if k in spread else None for k in periods],
         'devaluacion':[deval_signal(deval[k]) if k in deval else None for k in periods]},
         'values':{'salario':[salary_dev.get(k) for k in periods],'precio':[price_dev.get(k) for k in periods],
-                  'rentabilidad':[yields[k]-rate if k in yields else None for k in periods],'devaluacion':[deval.get(k) for k in periods]},
+                  'rentabilidad':[spread.get(k) for k in periods],'devaluacion':[deval.get(k) for k in periods]},
         'blue_until':max((k for k in deval if deval_parts[k][2]=='blue' and k in periods),default=None)}
     return {'indicators':indicators,'history':history,'settings':cfg}
 
