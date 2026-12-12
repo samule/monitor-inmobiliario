@@ -167,6 +167,17 @@
     "title": "Préstamos hipotecarios al sector privado · saldo a fin de mes, millones de ARS"
   },
   {
+    "id": "mortgage_rate",
+    "filename": "tasa_hipotecarios_uva.json",
+    "page": "https://www.bcra.gob.ar/PublicacionesEstadisticas/Principales_variables.asp",
+    "url": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/1240",
+    "since": "2016-05-01",
+    "aggregate": "last",
+    "provider": "BCRA",
+    "format": "bcra",
+    "title": "Tasa de interés de préstamos hipotecarios en UVA · TNA promedio mensual"
+  },
+  {
     "id": "cbt",
     "filename": "serie_cba_cbt.xls",
     "page": "https://www.indec.gob.ar/indec/web/Nivel4-Tema-4-43-149",

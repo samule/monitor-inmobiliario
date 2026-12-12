@@ -148,8 +148,29 @@ class PipelineTests(unittest.TestCase):
         # Cuota inicial / alquiler, calculada aparte para el 2T 2025.
         months=['2025-04','2025-05','2025-06']; fx=self.ds['fx'][0]; rent=self.ds['rent'][0]
         principal=self.ds['used2'][0][k]['values'][0]*43*sum(fx[x]['values'][0] for x in months)/3*self.settings['mortgage_ltv']
-        ratio=100*m.french_payment(principal,4.5,20)/(sum(rent[x]['values'][1] for x in months)/3)
+        # La tasa es el promedio trimestral de la serie 1240 del BCRA, no un supuesto fijo.
+        raw=self.ds['mortgage_rate'][0]; q_rate=sum(raw[x]['values'][0] for x in months)/3
+        self.assertAlmostEqual(m.quarter_rate(m.mortgage_rates({'mortgage_rate':raw},self.settings),k),q_rate,places=12)
+        payment=m.french_payment(principal,q_rate,20)
+        ratio=100*payment/(sum(rent[x]['values'][1] for x in months)/3)
         self.assertAlmostEqual(dict((p[0],p[1]) for p in card['views'][2]['lines'][0]['points'])[k],ratio,places=10)
+        # Salario de bolsillo = RIPTE × net_salary_share.
+        wage=self.ds['ripte'][0]
+        share=100*payment/(self.settings['net_salary_share']*sum(wage[x]['values'][0] for x in months)/3)
+        self.assertAlmostEqual(dict((p[0],p[1]) for p in card['views'][3]['lines'][0]['points'])[k],share,places=10)
+
+    def test_mortgage_rate_skips_months_without_credit(self):
+        raw=self.ds['mortgage_rate'][0]
+        # Abril de 2023: la serie marca 0,47% porque casi no se dieron créditos.
+        self.assertLess(raw['2023-04']['values'][0],self.settings['mortgage_rate_floor_pct'])
+        rates=m.mortgage_rates({'mortgage_rate':raw},self.settings)
+        self.assertNotIn('2023-04',rates); self.assertIn('2025-06',rates)
+        self.assertIsNone(m.quarter_rate(rates,'2023-06'))
+        lines=[l for l in self.cards[6]['views'][2]['lines'] if l['name']=='Tasa crédito UVA (BCRA)']+self.cards[9]['views'][2]['lines']
+        self.assertEqual(len(lines),3)
+        for line in lines: self.assertFalse([p for p in line['points'] if '2022-07'<=p[0]<='2024-06'])
+        sem=m.build_semaforo(self.ds,self.settings); h=sem['history']
+        self.assertIsNone(h['rows']['rentabilidad'][h['periods'].index('2023-06')])
 
     def test_salary_and_basket_in_dollars_match_video_figures(self):
         # El video (agosto de 2025) cita RIPTE de junio de 2025 en USD 1238 y la canasta en USD 308.
@@ -176,10 +197,11 @@ class PipelineTests(unittest.TestCase):
         ind={i['id']:i for i in sem['indicators']}
         self.assertEqual(list(ind),['salario','precio','empleo','rentabilidad','devaluacion'])
         self.assertIsNone(ind['empleo']['status'])
-        # Rentabilidad: igual que la vista de 2 ambientes usados del gráfico 7, menos la tasa supuesta.
+        # Rentabilidad: igual que la vista de 2 ambientes usados del gráfico 7, menos la tasa del BCRA del trimestre.
         k=ind['rentabilidad']['period']
-        expected=dict((p[0],p[1]) for p in self.cards[6]['views'][2]['lines'][1]['points'])[k]
-        self.assertAlmostEqual(ind['rentabilidad']['value'],expected-self.settings['mortgage_rate_pct'],places=10)
+        lines={l['name']:dict((p[0],p[1]) for p in l['points']) for l in self.cards[6]['views'][2]['lines']}
+        self.assertAlmostEqual(ind['rentabilidad']['average'],lines['Tasa crédito UVA (BCRA)'][k],places=12)
+        self.assertAlmostEqual(ind['rentabilidad']['value'],lines['2 ambientes'][k]-lines['Tasa crédito UVA (BCRA)'][k],places=10)
         # Devaluación real de 12 meses con dólar MEP e IPCBA.
         k=ind['devaluacion']['period']; prev=m.shift_month(k,-12); fx=self.ds['fx'][0]; ipc=self.ds['ipc'][0]
         real=100*((fx[k]['values'][0]/fx[prev]['values'][0])/(ipc[k]['values'][0]/ipc[prev]['values'][0])-1)
